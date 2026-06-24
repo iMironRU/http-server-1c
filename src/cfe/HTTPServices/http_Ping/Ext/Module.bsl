@@ -1,4 +1,4 @@
-// Health-check endpoint расширения http_HTTPСервер.
+﻿// Health-check endpoint расширения http_HTTPСервер.
 // URL: /<base>/hs/http/ping -> 200 text/plain "Пинг-Понг".
 // Заодно служит smoke-тестом всего конвейера.
 

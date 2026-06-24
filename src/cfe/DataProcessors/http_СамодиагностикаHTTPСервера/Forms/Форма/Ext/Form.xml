@@ -1,13 +1,12 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
-	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
-		<Autofill>true</Autofill>
-	</AutoCommandBar>
-	&#13;
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
-	</Events><ChildItems>
+	</Events>
+	<ChildItems>
 		<Button name="КнопкаЗапустить" id="1">
+			<Type>UsualButton</Type>
 			<CommandName>Form.Command.ЗапуститьТесты</CommandName>
 			<Title>
 				<v8:item>
@@ -19,11 +18,34 @@
 		</Button>
 		<Table name="ТаблицаРезультатовНаФорме" id="3">
 			<DataPath>ТаблицаРезультатов</DataPath>
+			<RowFilter xsi:nil="true"/>
 			<ContextMenu name="ТаблицаРезультатовНаФормеКонтекстноеМеню" id="4"/>
 			<AutoCommandBar name="ТаблицаРезультатовНаФормеКоманднаяПанель" id="5"/>
-			<SearchStringAddition name="ТаблицаРезультатовНаФормеСтрокаПоиска" id="6"/>
-			<ViewStatusAddition name="ТаблицаРезультатовНаФормеСостояниеПросмотра" id="7"/>
-			<SearchControlAddition name="ТаблицаРезультатовНаФормеУправлениеПоиском" id="8"/>
+			<ExtendedTooltip name="ТаблицаРезультатовНаФормеРасширеннаяПодсказка" id="34"/>
+			<SearchStringAddition name="ТаблицаРезультатовНаФормеСтрокаПоиска" id="6">
+				<AdditionSource>
+					<Item>ТаблицаРезультатовНаФорме</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаРезультатовНаФормеСтрокаПоискаКонтекстноеМеню" id="35"/>
+				<ExtendedTooltip name="ТаблицаРезультатовНаФормеСтрокаПоискаРасширеннаяПодсказка" id="36"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаРезультатовНаФормеСостояниеПросмотра" id="7">
+				<AdditionSource>
+					<Item>ТаблицаРезультатовНаФорме</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаРезультатовНаФормеСостояниеПросмотраКонтекстноеМеню" id="37"/>
+				<ExtendedTooltip name="ТаблицаРезультатовНаФормеСостояниеПросмотраРасширеннаяПодсказка" id="38"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаРезультатовНаФормеУправлениеПоиском" id="8">
+				<AdditionSource>
+					<Item>ТаблицаРезультатовНаФорме</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаРезультатовНаФормеУправлениеПоискомКонтекстноеМеню" id="39"/>
+				<ExtendedTooltip name="ТаблицаРезультатовНаФормеУправлениеПоискомРасширеннаяПодсказка" id="40"/>
+			</SearchControlAddition>
 			<ChildItems>
 				<InputField name="КолонкаТест" id="9">
 					<DataPath>ТаблицаРезультатов.Тест</DataPath>
@@ -95,6 +117,7 @@
 			<ExtendedTooltip name="ПолеПарольРасширеннаяПодсказка" id="26"/>
 		</InputField>
 		<Button name="КнопкаОбновление" id="27">
+			<Type>UsualButton</Type>
 			<CommandName>Form.Command.ПроверитьОбновление</CommandName>
 			<Title>
 				<v8:item>
@@ -110,6 +133,7 @@
 			<ExtendedTooltip name="ПолеТекущаяВерсияРасширеннаяПодсказка" id="31"/>
 		</InputField>
 		<Button name="КнопкаСнятьБезопасныйРежим" id="32">
+			<Type>UsualButton</Type>
 			<CommandName>Form.Command.СнятьБезопасныйРежим</CommandName>
 			<ExtendedTooltip name="КнопкаСнятьБезопасныйРежимРасширеннаяПодсказка" id="33"/>
 		</Button>
@@ -128,30 +152,30 @@
 			<Columns>
 				<Column name="Тест" id="1">
 					<Type>
-							<v8:Type>xs:string</v8:Type>
-							<v8:StringQualifiers>
-								<v8:Length>150</v8:Length>
-								<v8:AllowedLength>Variable</v8:AllowedLength>
-							</v8:StringQualifiers>
-						</Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>150</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
 				</Column>
 				<Column name="Статус" id="2">
 					<Type>
-							<v8:Type>xs:string</v8:Type>
-							<v8:StringQualifiers>
-								<v8:Length>20</v8:Length>
-								<v8:AllowedLength>Variable</v8:AllowedLength>
-							</v8:StringQualifiers>
-						</Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>20</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
 				</Column>
 				<Column name="Сообщение" id="3">
 					<Type>
-							<v8:Type>xs:string</v8:Type>
-							<v8:StringQualifiers>
-								<v8:Length>500</v8:Length>
-								<v8:AllowedLength>Variable</v8:AllowedLength>
-							</v8:StringQualifiers>
-						</Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>500</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
 				</Column>
 			</Columns>
 		</Attribute>
@@ -192,7 +216,7 @@
 			</Type>
 		</Attribute>
 	</Attributes>
-<Commands>
+	<Commands>
 		<Command name="ЗапуститьТесты" id="1">
 			<Action>ЗапуститьТесты</Action>
 		</Command>
@@ -202,4 +226,5 @@
 		<Command name="СнятьБезопасныйРежим" id="3">
 			<Action>СнятьБезопасныйРежим</Action>
 		</Command>
-	</Commands></Form>
+	</Commands>
+</Form>

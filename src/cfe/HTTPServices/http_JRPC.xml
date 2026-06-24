@@ -24,6 +24,7 @@
 							<v8:content>Call</v8:content>
 						</v8:item>
 					</Synonym>
+					<Comment/>
 					<Template>/call</Template>
 				</Properties>
 				<ChildObjects>
@@ -36,6 +37,7 @@
 									<v8:content>Post</v8:content>
 								</v8:item>
 							</Synonym>
+							<Comment/>
 							<HTTPMethod>POST</HTTPMethod>
 							<Handler>CallPost</Handler>
 						</Properties>

@@ -24,6 +24,7 @@
 							<v8:content>Ping</v8:content>
 						</v8:item>
 					</Synonym>
+					<Comment/>
 					<Template>/ping</Template>
 				</Properties>
 				<ChildObjects>
@@ -36,6 +37,7 @@
 									<v8:content>Get</v8:content>
 								</v8:item>
 							</Synonym>
+							<Comment/>
 							<HTTPMethod>GET</HTTPMethod>
 							<Handler>PingGet</Handler>
 						</Properties>
