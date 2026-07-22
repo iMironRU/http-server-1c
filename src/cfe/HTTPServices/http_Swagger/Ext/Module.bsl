@@ -1,4 +1,4 @@
-// Раздача OpenAPI спецификации и Swagger UI.
+﻿// Раздача OpenAPI спецификации и Swagger UI.
 // URL: /<base>/hs/swagger/{File}
 //   GET /swagger/             -> Swagger UI HTML
 //   GET /swagger/index.html   -> Swagger UI HTML

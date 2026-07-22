@@ -1,0 +1,345 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Настройки OIDC-провайдера</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="КоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаЗаписать" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Записать</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Записать</v8:content>
+					</v8:item>
+				</Title>
+				<DefaultButton>true</DefaultButton>
+				<ExtendedTooltip name="КнопкаЗаписатьРасширеннаяПодсказка" id="2"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОсновное" id="3">
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновноеРасширеннаяПодсказка" id="4"/>
+			<ChildItems>
+				<CheckBoxField name="ИспользоватьПровайдер" id="5">
+					<DataPath>ИспользоватьПровайдер</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<TitleLocation>Right</TitleLocation>
+					<ContextMenu name="ИспользоватьПровайдерКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="ИспользоватьПровайдерРасширеннаяПодсказка" id="7"/>
+				</CheckBoxField>
+				<LabelDecoration name="Пояснение" id="8">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Выключено — все OIDC-эндпоинты отвечают 404, HTTP-сервер работает без OIDC.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="ПояснениеРасширеннаяПодсказка" id="10"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаSubject" id="49">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идентификатор субъекта (sub)</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>true</ShowTitle>
+			<ExtendedTooltip name="ГруппаSubjectРасширеннаяПодсказка" id="50"/>
+			<ChildItems>
+				<InputField name="ФорматSubject" id="51">
+					<DataPath>ФорматSubject</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Формат sub</v8:content>
+						</v8:item>
+					</Title>
+					<ListChoiceMode>true</ListChoiceMode>
+					<ChoiceListButton>true</ChoiceListButton>
+					<ContextMenu name="ФорматSubjectКонтекстноеМеню" id="52"/>
+					<ExtendedTooltip name="ФорматSubjectРасширеннаяПодсказка" id="53"/>
+				</InputField>
+				<LabelDecoration name="ПояснениеSubject" id="54">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Что попадает в claim sub. Проверка токена на /userinfo — всегда нативная (accessTokenAuthentication в VRD). Имя → sub = имя ИБ-пользователя, в VRD authenticationUserPropertyName=name. Email → sub = адрес из контактной информации, СсылкаUUID → sub = стабильный UUID ссылки; оба используют в VRD authenticationUserPropertyName=matchingKey (у ИБ-пользователя нет свойства email, поэтому Email тоже через matchingKey). Ключ сопоставления (КлючиСопоставленияПользователя[адрес публикации] = sub) провизионится автоматически при выпуске токена. Публикацию /userinfo под режим задаёт URL сервиса UserInfo выше.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеSubjectКонтекстноеМеню" id="55"/>
+					<ExtendedTooltip name="ПояснениеSubjectРасширеннаяПодсказка" id="56"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаURL" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адреса</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>true</ShowTitle>
+			<ExtendedTooltip name="ГруппаURLРасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<InputField name="АдресПубликации" id="13">
+					<DataPath>АдресПубликации</DataPath>
+					<HorizontalStretch>true</HorizontalStretch>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>http://host/base — используется как iss в токенах</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="АдресПубликацииКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="АдресПубликацииРасширеннаяПодсказка" id="15"/>
+				</InputField>
+				<InputField name="URLПроверкиПароля" id="16">
+					<DataPath>URLПроверкиПароля</DataPath>
+					<HorizontalStretch>true</HorizontalStretch>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>.../hs/oidc-credcheck/whoami (отдельная публикация без служебного пользователя)</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="URLПроверкиПароляКонтекстноеМеню" id="17"/>
+					<ExtendedTooltip name="URLПроверкиПароляРасширеннаяПодсказка" id="18"/>
+				</InputField>
+				<InputField name="URLUserInfo" id="19">
+					<DataPath>URLUserInfo</DataPath>
+					<HorizontalStretch>true</HorizontalStretch>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>.../hs/oidc-userinfo/userinfo (публикация с accessTokenAuthentication)</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="URLUserInfoКонтекстноеМеню" id="20"/>
+					<ExtendedTooltip name="URLUserInfoРасширеннаяПодсказка" id="21"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаФорма" id="22">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Форма авторизации</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>true</ShowTitle>
+			<ExtendedTooltip name="ГруппаФормаРасширеннаяПодсказка" id="23"/>
+			<ChildItems>
+				<LabelDecoration name="ПояснениеФорма" id="24">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пусто — используется макет oidc_ФормаАвторизации из Конфигуратора. Заполнено — этот HTML (плейсхолдеры %CLIENT_NAME%, %ACTION_URL%, %CLIENT_ID%, %REDIRECT_URI%, %SCOPE%, %STATE%, %NONCE%, %CODE_CHALLENGE%, %CODE_CHALLENGE_METHOD%, %ERROR_BLOCK%).</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеФормаКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ПояснениеФормаРасширеннаяПодсказка" id="26"/>
+				</LabelDecoration>
+				<InputField name="HTMLФормы" id="27">
+					<DataPath>HTMLФормы</DataPath>
+					<MultiLine>true</MultiLine>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>8</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="HTMLФормыКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="HTMLФормыРасширеннаяПодсказка" id="29"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаКлючи" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Ключ подписи</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>true</ShowTitle>
+			<ExtendedTooltip name="ГруппаКлючиРасширеннаяПодсказка" id="31"/>
+			<ChildItems>
+				<InputField name="ТекущийKid" id="32">
+					<DataPath>ТекущийKid</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активный kid</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ТекущийKidКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТекущийKidРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<LabelDecoration name="ПояснениеКлюч" id="35">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Ротация: текущий ключ останется в JWKS для проверки ранее выданных токенов, новый станет активным для подписи. После ротации обновите публичный ключ в VRD (accessTokenAuthentication).</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеКлючКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ПояснениеКлючРасширеннаяПодсказка" id="37"/>
+				</LabelDecoration>
+				<Button name="КнопкаРотация" id="38">
+					<CommandName>Form.Command.РотироватьКлюч</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сгенерировать новый ключ (ротация)</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="КнопкаРотацияРасширеннаяПодсказка" id="39"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="ИспользоватьПровайдер" id="40">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Использовать OIDC-провайдер</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ФорматSubject" id="48">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Формат sub</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>20</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АдресПубликации" id="41">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Адрес публикации (issuer)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="URLПроверкиПароля" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>URL сервиса проверки пароля</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="URLUserInfo" id="43">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>URL сервиса UserInfo</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>500</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="HTMLФормы" id="44">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>HTML формы авторизации (переопределение макета)</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекущийKid" id="45">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активный kid</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Записать" id="46">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Записать</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Записать</Action>
+		</Command>
+		<Command name="РотироватьКлюч" id="47">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать новый ключ (ротация)</v8:content>
+				</v8:item>
+			</Title>
+			<Action>РотироватьКлюч</Action>
+		</Command>
+	</Commands>
+</Form>

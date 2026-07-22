@@ -12,7 +12,7 @@
 			<Comment/>
 			<MethodName>CommonModule.http_РегламентныеЗадания.СократитьЖурналы</MethodName>
 			<Description>Сокращение журналов HTTP-запросов</Description>
-			<Key></Key>
+			<Key/>
 			<Use>false</Use>
 			<Predefined>false</Predefined>
 			<RestartCountOnFailure>3</RestartCountOnFailure>

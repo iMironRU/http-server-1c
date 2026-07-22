@@ -1,0 +1,448 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>true</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаКнопок" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Действия</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаКнопокРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Button name="ОбновитьСервисы" id="3">
+					<CommandName>Form.Command.ОбновитьСервисы</CommandName>
+					<ExtendedTooltip name="ОбновитьСервисыРасширеннаяПодсказка" id="4"/>
+				</Button>
+				<Button name="СоздатьAnon" id="5">
+					<CommandName>Form.Command.СоздатьAnon</CommandName>
+					<ExtendedTooltip name="СоздатьAnonРасширеннаяПодсказка" id="6"/>
+				</Button>
+				<Button name="СформироватьVRD" id="7">
+					<CommandName>Form.Command.СформироватьVRD</CommandName>
+					<ExtendedTooltip name="СформироватьVRDРасширеннаяПодсказка" id="8"/>
+				</Button>
+				<Button name="СформироватьApache" id="9">
+					<CommandName>Form.Command.СформироватьApache</CommandName>
+					<ExtendedTooltip name="СформироватьApacheРасширеннаяПодсказка" id="10"/>
+				</Button>
+				<Button name="СохранитьVRD" id="82">
+					<CommandName>Form.Command.СохранитьVRDВФайл</CommandName>
+					<ExtendedTooltip name="СохранитьVRDРасширеннаяПодсказка" id="83"/>
+				</Button>
+				<Button name="СохранитьApache" id="84">
+					<CommandName>Form.Command.СохранитьApacheВФайл</CommandName>
+					<ExtendedTooltip name="СохранитьApacheРасширеннаяПодсказка" id="85"/>
+				</Button>
+				<Button name="СоздатьСекрет" id="86">
+					<CommandName>Form.Command.СоздатьСекрет</CommandName>
+					<ExtendedTooltip name="СоздатьСекретРасширеннаяПодсказка" id="87"/>
+				</Button>
+				<Button name="ВыбратьПутьVRD" id="88">
+					<CommandName>Form.Command.ВыбратьПутьVRD</CommandName>
+					<ExtendedTooltip name="ВыбратьПутьVRDРасширеннаяПодсказка" id="89"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСервисы" id="11">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>1. HTTP-сервисы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаСервисыРасширеннаяПодсказка" id="12"/>
+			<ChildItems>
+				<Table name="СписокСервисов" id="13">
+					<DataPath>Сервисы</DataPath>
+					<ContextMenu name="СписокСервисовКонтекстноеМеню" id="14"/>
+					<AutoCommandBar name="СписокСервисовКоманднаяПанель" id="15"/>
+					<SearchStringAddition name="СписокСервисовСтрокаПоиска" id="16"/>
+					<ViewStatusAddition name="СписокСервисовСостояниеПросмотра" id="17"/>
+					<SearchControlAddition name="СписокСервисовУправлениеПоиском" id="18"/>
+					<ChildItems>
+						<InputField name="ИмяСервиса" id="19">
+							<DataPath>Сервисы.ИмяСервиса</DataPath>
+							<ContextMenu name="ИмяСервисаКонтекстноеМеню" id="20"/>
+							<ExtendedTooltip name="ИмяСервисаРасширеннаяПодсказка" id="21"/>
+						</InputField>
+						<InputField name="Синоним" id="22">
+							<DataPath>Сервисы.Синоним</DataPath>
+							<ContextMenu name="СинонимКонтекстноеМеню" id="23"/>
+							<ExtendedTooltip name="СинонимРасширеннаяПодсказка" id="24"/>
+						</InputField>
+						<InputField name="RootURL" id="25">
+							<DataPath>Сервисы.RootURL</DataPath>
+							<ContextMenu name="RootURLКонтекстноеМеню" id="26"/>
+							<ExtendedTooltip name="RootURLРасширеннаяПодсказка" id="27"/>
+						</InputField>
+						<CheckBoxField name="Публиковать" id="28">
+							<DataPath>Сервисы.Публиковать</DataPath>
+							<ContextMenu name="ПубликоватьКонтекстноеМеню" id="29"/>
+							<ExtendedTooltip name="ПубликоватьРасширеннаяПодсказка" id="30"/>
+						</CheckBoxField>
+						<InputField name="РежимАутентификации" id="31">
+							<DataPath>Сервисы.РежимАутентификации</DataPath>
+							<ContextMenu name="РежимАутентификацииКонтекстноеМеню" id="32"/>
+							<ExtendedTooltip name="РежимАутентификацииРасширеннаяПодсказка" id="33"/>
+						</InputField>
+						<InputField name="Audience" id="34">
+							<DataPath>Сервисы.Audience</DataPath>
+							<ContextMenu name="AudienceКонтекстноеМеню" id="35"/>
+							<ExtendedTooltip name="AudienceРасширеннаяПодсказка" id="36"/>
+						</InputField>
+						<InputField name="АктивныхСекретов" id="37">
+							<DataPath>Сервисы.АктивныхСекретов</DataPath>
+							<ContextMenu name="АктивныхСекретовКонтекстноеМеню" id="38"/>
+							<ExtendedTooltip name="АктивныхСекретовРасширеннаяПодсказка" id="39"/>
+						</InputField>
+					</ChildItems>
+				</Table>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПараметры" id="42">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>2. Параметры публикации</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="43"/>
+			<ChildItems>
+				<InputField name="BasePath" id="44">
+					<DataPath>BasePath</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>URL-путь публикации (base в vrd, например /tmp_trade_001)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="BasePathКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="BasePathРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="Srvr" id="47">
+					<DataPath>Srvr</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сервер 1С (Srvr)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="SrvrКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="SrvrРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="Ref" id="50">
+					<DataPath>Ref</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя базы на сервере (Ref)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="RefКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="RefРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="IBPathFile" id="53">
+					<DataPath>IBPathFile</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИЛИ путь к файловой базе (File=…)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="IBPathFileКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="IBPathFileРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="PathVRDНаСервереApache" id="56">
+					<DataPath>PathVRDНаСервереApache</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Путь к vrd на стороне Apache (для include)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="PathVRDНаСервереApacheКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="PathVRDНаСервереApacheРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="Эмитент" id="59">
+					<DataPath>Эмитент</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>JWT issuer (обычно ssl)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЭмитентКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ЭмитентРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="АнонимныйПольз" id="62">
+					<DataPath>АнонимныйПольз</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Имя ИБ-пользователя для анонимных сервисов</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="АнонимныйПользКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="АнонимныйПользРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<CheckBoxField name="ИспользоватьDebug" id="65">
+					<DataPath>ИспользоватьDebug</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>&lt;debug&gt; в vrd</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ИспользоватьDebugКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ИспользоватьDebugРасширеннаяПодсказка" id="67"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРезультаты" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>3. Сгенерированные файлы</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаРезультатыРасширеннаяПодсказка" id="69"/>
+			<ChildItems>
+				<LabelDecoration name="ЛейблVRD" id="70">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>default.vrd:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЛейблVRDКонтекстноеМеню" id="71"/>
+					<ExtendedTooltip name="ЛейблVRDРасширеннаяПодсказка" id="72"/>
+				</LabelDecoration>
+				<InputField name="ТекстVRD" id="73">
+					<DataPath>ТекстVRD</DataPath>
+					<ContextMenu name="ТекстVRDКонтекстноеМеню" id="74"/>
+					<ExtendedTooltip name="ТекстVRDРасширеннаяПодсказка" id="75"/>
+				</InputField>
+				<LabelDecoration name="ЛейблApache" id="76">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>http-server-1c.conf:</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ЛейблApacheКонтекстноеМеню" id="77"/>
+					<ExtendedTooltip name="ЛейблApacheРасширеннаяПодсказка" id="78"/>
+				</LabelDecoration>
+				<InputField name="ТекстApacheConf" id="79">
+					<DataPath>ТекстApacheConf</DataPath>
+					<ContextMenu name="ТекстApacheConfКонтекстноеМеню" id="80"/>
+					<ExtendedTooltip name="ТекстApacheConfРасширеннаяПодсказка" id="81"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.http_МастерПубликации</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+		<Attribute name="Сервисы" id="2">
+			<Type>
+				<v8:Type>v8:ValueTable</v8:Type>
+			</Type>
+			<Columns>
+				<Column name="ИмяСервиса" id="1">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Синоним" id="2">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Публиковать" id="3">
+					<Type>
+						<v8:Type>xs:boolean</v8:Type>
+					</Type>
+				</Column>
+				<Column name="РежимАутентификации" id="4">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="Audience" id="5">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="АктивныхСекретов" id="6">
+					<Type>
+						<v8:Type>xs:decimal</v8:Type>
+						<v8:NumberQualifiers>
+							<v8:Digits>10</v8:Digits>
+							<v8:FractionDigits>0</v8:FractionDigits>
+							<v8:AllowedSign>Any</v8:AllowedSign>
+						</v8:NumberQualifiers>
+					</Type>
+				</Column>
+				<Column name="RootURL" id="7">
+					<Type>
+						<v8:Type>xs:string</v8:Type>
+						<v8:StringQualifiers>
+							<v8:Length>0</v8:Length>
+							<v8:AllowedLength>Variable</v8:AllowedLength>
+						</v8:StringQualifiers>
+					</Type>
+				</Column>
+				<Column name="СсылкаНаСервис" id="8">
+					<Type>
+						<v8:Type>cfg:CatalogRef.http_HTTPСервисы</v8:Type>
+					</Type>
+				</Column>
+			</Columns>
+		</Attribute>
+		<Attribute name="BasePath" id="3">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Srvr" id="4">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Ref" id="5">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="IBPathFile" id="6">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="Эмитент" id="7">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="АнонимныйПольз" id="8">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьDebug" id="9">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="PathVRDНаСервереApache" id="10">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СрокЖизниСекунд" id="11">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстVRD" id="12">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ТекстApacheConf" id="13">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+<Commands>
+		<Command name="ОбновитьСервисы" id="1">
+			<Action>ОбновитьСервисы</Action>
+		</Command>
+		<Command name="СоздатьAnon" id="2">
+			<Action>СоздатьAnon</Action>
+		</Command>
+		<Command name="СоздатьСекрет" id="3">
+			<Action>СоздатьСекрет</Action>
+		</Command>
+		<Command name="СформироватьVRD" id="4">
+			<Action>СформироватьVRD</Action>
+		</Command>
+		<Command name="СформироватьApache" id="5">
+			<Action>СформироватьApache</Action>
+		</Command>
+		<Command name="СохранитьVRDВФайл" id="6">
+			<Action>СохранитьVRDВФайл</Action>
+		</Command>
+		<Command name="СохранитьApacheВФайл" id="7">
+			<Action>СохранитьApacheВФайл</Action>
+		</Command>
+		<Command name="ВыбратьПутьVRD" id="8">
+			<Action>ВыбратьПутьVRD</Action>
+		</Command>
+	</Commands></Form>

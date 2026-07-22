@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>true</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаКоманды" id="1">
+			<ExtendedTooltip name="ГруппаКомандыРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<Button name="ЗаписатьНастройки" id="3">
+					<CommandName>Form.Command.ЗаписатьНастройки</CommandName>
+					<ExtendedTooltip name="ЗаписатьНастройкиРасширеннаяПодсказка" id="4"/>
+				</Button>
+				<Button name="ОткрытьМастерПубликации" id="5">
+					<CommandName>Form.Command.ОткрытьМастерПубликации</CommandName>
+					<ExtendedTooltip name="ОткрытьМастерПубликацииРасширеннаяПодсказка" id="6"/>
+				</Button>
+				<Button name="ОткрытьСамодиагностику" id="7">
+					<CommandName>Form.Command.ОткрытьСамодиагностику</CommandName>
+					<ExtendedTooltip name="ОткрытьСамодиагностикуРасширеннаяПодсказка" id="8"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЛогирование" id="9">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Журналирование</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаЛогированиеРасширеннаяПодсказка" id="10"/>
+			<ChildItems>
+				<InputField name="УровеньЛогирования" id="11">
+					<DataPath>УровеньЛогирования</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Уровень логирования (0=Ошибки, 1=Предупреждения, 2=Информация, 3=Отладка)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="УровеньЛогированияКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="УровеньЛогированияРасширеннаяПодсказка" id="13"/>
+				</InputField>
+				<CheckBoxField name="ИспользоватьРегламентныеЗадания" id="14">
+					<DataPath>ИспользоватьРегламентныеЗадания</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Запускать регламентные задания (сокращение журналов, очистка refresh-токенов)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ИспользоватьРегламентныеЗаданияКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="ИспользоватьРегламентныеЗаданияРасширеннаяПодсказка" id="16"/>
+				</CheckBoxField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПереходы" id="17">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Быстрый переход</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаПереходыРасширеннаяПодсказка" id="18"/>
+			<ChildItems>
+				<Button name="ОткрытьСправочникHTTPСервисы" id="19">
+					<CommandName>Form.Command.ОткрытьСправочникHTTPСервисы</CommandName>
+					<ExtendedTooltip name="ОткрытьСправочникHTTPСервисыРасширеннаяПодсказка" id="20"/>
+				</Button>
+				<Button name="ОткрытьСправочникAPIКлючи" id="21">
+					<CommandName>Form.Command.ОткрытьСправочникAPIКлючи</CommandName>
+					<ExtendedTooltip name="ОткрытьСправочникAPIКлючиРасширеннаяПодсказка" id="22"/>
+				</Button>
+				<Button name="ОткрытьРегистрНастройкиПубликаций" id="23">
+					<CommandName>Form.Command.ОткрытьРегистрНастройкиПубликаций</CommandName>
+					<ExtendedTooltip name="ОткрытьРегистрНастройкиПубликацийРасширеннаяПодсказка" id="24"/>
+				</Button>
+				<Button name="ОткрытьРегистрЖурнала" id="25">
+					<CommandName>Form.Command.ОткрытьРегистрЖурнала</CommandName>
+					<ExtendedTooltip name="ОткрытьРегистрЖурналаРасширеннаяПодсказка" id="26"/>
+				</Button>
+				<Button name="ОткрытьРегистрRefreshТокенов" id="27">
+					<CommandName>Form.Command.ОткрытьРегистрRefreshТокенов</CommandName>
+					<ExtendedTooltip name="ОткрытьРегистрRefreshТокеновРасширеннаяПодсказка" id="28"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаИнтеграция" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Интеграция</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаИнтеграцияРасширеннаяПодсказка" id="30"/>
+			<ChildItems>
+				<InputField name="URLGitHubРепозиторий" id="31">
+					<DataPath>URLGitHubРепозиторий</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>URL репозитория для проверки обновлений (GitHub API)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="URLGitHubРепозиторийКонтекстноеМеню" id="32"/>
+					<ExtendedTooltip name="URLGitHubРепозиторийРасширеннаяПодсказка" id="33"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="УровеньЛогирования" id="1">
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>10</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Any</v8:AllowedSign>
+				</v8:NumberQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ИспользоватьРегламентныеЗадания" id="2">
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="URLGitHubРепозиторий" id="3">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+<Commands>
+		<Command name="ЗаписатьНастройки" id="1">
+			<Action>ЗаписатьНастройки</Action>
+		</Command>
+		<Command name="ОткрытьМастерПубликации" id="2">
+			<Action>ОткрытьМастерПубликации</Action>
+		</Command>
+		<Command name="ОткрытьСамодиагностику" id="3">
+			<Action>ОткрытьСамодиагностику</Action>
+		</Command>
+		<Command name="ОткрытьСправочникHTTPСервисы" id="4">
+			<Action>ОткрытьСправочникHTTPСервисы</Action>
+		</Command>
+		<Command name="ОткрытьСправочникAPIКлючи" id="5">
+			<Action>ОткрытьСправочникAPIКлючи</Action>
+		</Command>
+		<Command name="ОткрытьРегистрНастройкиПубликаций" id="6">
+			<Action>ОткрытьРегистрНастройкиПубликаций</Action>
+		</Command>
+		<Command name="ОткрытьРегистрЖурнала" id="7">
+			<Action>ОткрытьРегистрЖурнала</Action>
+		</Command>
+		<Command name="ОткрытьРегистрRefreshТокенов" id="8">
+			<Action>ОткрытьРегистрRefreshТокенов</Action>
+		</Command>
+	</Commands></Form>

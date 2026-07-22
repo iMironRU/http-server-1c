@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Клиент OIDC</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<Events>
+		<Event name="OnOpen">ПриОткрытии</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаОсновное" id="1">
+			<Group>Vertical</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаОсновноеРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<InputField name="Наименование" id="3">
+					<DataPath>Объект.Наименование</DataPath>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Отображаемое имя приложения</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="5"/>
+				</InputField>
+				<InputField name="client_id" id="6">
+					<DataPath>Объект.client_id</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>client_id</v8:content>
+						</v8:item>
+					</Title>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Уникальный идентификатор клиента</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="client_idКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="client_idРасширеннаяПодсказка" id="8"/>
+				</InputField>
+				<InputField name="redirect_uri" id="9">
+					<DataPath>Объект.redirect_uri</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>redirect_uri</v8:content>
+						</v8:item>
+					</Title>
+					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<HorizontalStretch>true</HorizontalStretch>
+					<InputHint>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>https://app.example/callback — точное совпадение</v8:content>
+						</v8:item>
+					</InputHint>
+					<ContextMenu name="redirect_uriКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="redirect_uriРасширеннаяПодсказка" id="11"/>
+				</InputField>
+				<CheckBoxField name="Активен" id="12">
+					<DataPath>Объект.Активен</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<TitleLocation>Right</TitleLocation>
+					<ContextMenu name="АктивенКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="14"/>
+				</CheckBoxField>
+				<InputField name="Описание" id="15">
+					<DataPath>Объект.Описание</DataPath>
+					<MultiLine>true</MultiLine>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>3</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ОписаниеКонтекстноеМеню" id="16"/>
+					<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="17"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаСекрет" id="18">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Секрет клиента</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ShowTitle>true</ShowTitle>
+			<ExtendedTooltip name="ГруппаСекретРасширеннаяПодсказка" id="19"/>
+			<ChildItems>
+				<LabelDecoration name="ПодсказкаСекрет" id="20">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>client_secret хранится только как SHA-256 хеш и показывается один раз при генерации. Потеряли — сгенерируйте заново.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПодсказкаСекретКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="ПодсказкаСекретРасширеннаяПодсказка" id="22"/>
+				</LabelDecoration>
+				<InputField name="СтатусСекрета" id="23">
+					<DataPath>СтатусСекрета</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<TitleLocation>Left</TitleLocation>
+					<ContextMenu name="СтатусСекретаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="СтатусСекретаРасширеннаяПодсказка" id="25"/>
+				</InputField>
+				<Button name="КнопкаСгенерироватьСекрет" id="26">
+					<CommandName>Form.Command.СгенерироватьСекрет</CommandName>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сгенерировать client_secret</v8:content>
+						</v8:item>
+					</Title>
+					<ExtendedTooltip name="КнопкаСгенерироватьСекретРасширеннаяПодсказка" id="27"/>
+				</Button>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="28">
+			<Type>
+				<v8:Type>cfg:CatalogObject.oidc_КлиентыOIDC</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="СтатусСекрета" id="29">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Статус секрета</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>60</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="СгенерироватьСекрет" id="30">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сгенерировать client_secret</v8:content>
+				</v8:item>
+			</Title>
+			<Action>СгенерироватьСекрет</Action>
+		</Command>
+	</Commands>
+</Form>

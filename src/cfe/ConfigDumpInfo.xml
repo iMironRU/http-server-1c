@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.http_APIКлючи" id="944aa42d-6a8d-458c-951a-4ca7de4f91bc" configVersion="748b7ff22c4c49b936cd41e3516df480e5bee564">
+			<Metadata name="Catalog.http_APIКлючи.Attribute.ДатаПоследнегоИспользования" id="07230306-ebaf-428a-9354-b5f4429c47a8"/>
+			<Metadata name="Catalog.http_APIКлючи.Attribute.Активен" id="3faf697a-9c89-4f2d-a4b5-7339a52c20dc"/>
+			<Metadata name="Catalog.http_APIКлючи.Attribute.ХешКлюча" id="53b08366-300f-4e53-bb39-16dd209ac117"/>
+			<Metadata name="Catalog.http_APIКлючи.Attribute.Пользователь" id="c49b1d0b-7edb-4f0d-8233-7a54402d12bf"/>
+			<Metadata name="Catalog.http_APIКлючи.Attribute.ДатаСоздания" id="d4a1f97b-4ff5-4621-a6e7-3f542f09fe4c"/>
+			<Metadata name="Catalog.http_APIКлючи.Attribute.Описание" id="ece642ad-fed3-404d-a1d4-d25f580cc78c"/>
+		</Metadata>
+		<Metadata name="Catalog.http_APIКлючи.ObjectModule" id="944aa42d-6a8d-458c-951a-4ca7de4f91bc.0" configVersion="aa4aeede9abc161d487a1bde34b69a65a28e1b04"/>
+		<Metadata name="Catalog.http_HTTPСервисы" id="d1607ffe-ba7e-43ba-afbf-cd8b6eb462ba" configVersion="7a2e7d6b9c5570472170dcc036beaccb2dbe2201">
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.Используется" id="11f732df-00b3-4aa9-9307-e5f8b9821a03"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.КонтрольКонфликтовЗапросов" id="322d0b6f-4207-460c-81a6-148ccc596e5c"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.Журналирование" id="5c53c1c4-fca4-4745-91c9-faa9d461fa48"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.МаксимальнаяДлинаТелаЗапроса" id="6854c911-5397-42cb-aedb-f62acc2078d8"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.РегистрироватьТелоЗапроса" id="6ecc7277-52cd-4e36-891c-2f75f652d302"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.РегистрироватьТелоОтвета" id="876a8ce4-b5a6-42a1-97d5-2ca8f45685c1"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.ИмяЗаголовкаИдемпотентности" id="9cec921d-89b8-4ff0-a1d2-23a773b6969b"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.Описание" id="9e2afd1a-fc1b-49a9-84e4-c784d140568f"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.ОбеспечениеИдемпотентности" id="ae6524b6-327a-4a41-badb-978ede304780"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.ДнейХраненияЗаписейЖурналов" id="c47dd684-8d42-4931-854a-efd6d2eefb51"/>
+			<Metadata name="Catalog.http_HTTPСервисы.Attribute.ПериодГарантированнойРазблокировкиМин" id="fec17d81-e2d5-4aea-bcf3-c18b67461149"/>
+		</Metadata>
+		<Metadata name="Catalog.http_HTTPСервисы.ManagerModule" id="d1607ffe-ba7e-43ba-afbf-cd8b6eb462ba.3" configVersion="73c67f4bb81924e40fc29c0333ce56a9d82f7c06"/>
+		<Metadata name="Catalog.http_HTTPСервисы.ObjectModule" id="d1607ffe-ba7e-43ba-afbf-cd8b6eb462ba.0" configVersion="b00773ee8f1a892be4d1b26994b10aa8f7932141"/>
+		<Metadata name="CommonModule.http_HTTPКонвейер" id="89b88104-66b4-4853-ac0f-6bfc2770c6a8" configVersion="9fb8e686c3c9506540f6b3cd0feb95bf003fa094"/>
+		<Metadata name="CommonModule.http_HTTPКонвейер.Module" id="89b88104-66b4-4853-ac0f-6bfc2770c6a8.0" configVersion="1fd30db772c0b6e0520de8fba1d48c6e9d98e976"/>
+		<Metadata name="CommonModule.http_JRPCСервер" id="0eac8487-50bc-4d90-83ce-11466328c4e6" configVersion="a5e6d98144c54d86b5f6a12724b06bcf19da18f3"/>
+		<Metadata name="CommonModule.http_JRPCСервер.Module" id="0eac8487-50bc-4d90-83ce-11466328c4e6.0" configVersion="167728453bdcc8d5b2227b254ac26d442f1b281f"/>
+		<Metadata name="CommonModule.http_JRPCСерверСлужебный" id="4ea670b5-5823-48aa-8ce9-aa7a68a729d1" configVersion="8ee385cea7b18ffd133f0bc2ab5afd7f70948c7a"/>
+		<Metadata name="CommonModule.http_JRPCСерверСлужебный.Module" id="4ea670b5-5823-48aa-8ce9-aa7a68a729d1.0" configVersion="88924cc878a9b51da8644b4d5febe8cde3c5fe40"/>
+		<Metadata name="CommonModule.http_SwaggerГенератор" id="affa53ad-270a-4bd5-b323-b1287f1549c1" configVersion="fe0f8547386c0f1e1c154b1814bea00e92601366"/>
+		<Metadata name="CommonModule.http_SwaggerГенератор.Module" id="affa53ad-270a-4bd5-b323-b1287f1549c1.0" configVersion="29a15c3093a798aa220780f8ce972344589e42fc"/>
+		<Metadata name="CommonModule.http_SwaggerЗапросы" id="0098f16f-f0c8-45a4-8f9a-1c50fa5ac010" configVersion="2ece70eac1f6e48c877f7b2ef9827ef1c857ff06"/>
+		<Metadata name="CommonModule.http_SwaggerЗапросы.Module" id="0098f16f-f0c8-45a4-8f9a-1c50fa5ac010.0" configVersion="877dbef7e97417172e9258ac484f1345d53acc3f"/>
+		<Metadata name="CommonModule.http_АвтообновлениеСлужебный" id="57ee74d3-e006-4cc8-a780-3c9e6a3ebf5d" configVersion="f26d0ab8154c03b04e7ef444855f9d09a8393766"/>
+		<Metadata name="CommonModule.http_АвтообновлениеСлужебный.Module" id="57ee74d3-e006-4cc8-a780-3c9e6a3ebf5d.0" configVersion="a89272bb8680e9f65e4ef7028b0e251a2cec6a78"/>
+		<Metadata name="CommonModule.http_АдаптерЗапросОтветСлужебный" id="c96cfb2b-c019-4e30-b04f-0708a03f3395" configVersion="b68accc0aafa93ae4eb0614342c52457c64f5a46"/>
+		<Metadata name="CommonModule.http_АдаптерЗапросОтветСлужебный.Module" id="c96cfb2b-c019-4e30-b04f-0708a03f3395.0" configVersion="b64c0ff23f6b02e8876761b5d108419bfd34acc2"/>
+		<Metadata name="CommonModule.http_АутентификацияПереопределяемый" id="81e3e7b1-198a-4cf9-8bf3-5716834b6018" configVersion="187bc8cf47d661d9c1471e04fd67fa22b45ee826"/>
+		<Metadata name="CommonModule.http_АутентификацияПереопределяемый.Module" id="81e3e7b1-198a-4cf9-8bf3-5716834b6018.0" configVersion="a732fc01ebfb53352fbbd756c19ea9638d0a77dd"/>
+		<Metadata name="CommonModule.http_АутентификацияСлужебный" id="cf24e880-e6ce-49d2-9cf2-f4fbce0148a2" configVersion="8132ce4f6af59481c92f58a066de0f1e5191bfe3"/>
+		<Metadata name="CommonModule.http_АутентификацияСлужебный.Module" id="cf24e880-e6ce-49d2-9cf2-f4fbce0148a2.0" configVersion="d36c605953837e102948dc15b840243ae396f29d"/>
+		<Metadata name="CommonModule.http_ДемоJRPCHTTPПодсистема" id="9f2f2a68-a997-46c9-80df-9a6a7dedd38f" configVersion="c31f9201fc1da14abbdc17b10f217b248771d528"/>
+		<Metadata name="CommonModule.http_ДемоJRPCHTTPПодсистема.Module" id="9f2f2a68-a997-46c9-80df-9a6a7dedd38f.0" configVersion="9cd8395d0e471676b8c59228984abe032f60f86a"/>
+		<Metadata name="CommonModule.http_ИдемпотентностьСлужебный" id="eeba81c6-4888-478d-9089-6d312b5f270f" configVersion="d9c885b4a7614fa50a3cc0a43bc0322eeb996eb8"/>
+		<Metadata name="CommonModule.http_ИдемпотентностьСлужебный.Module" id="eeba81c6-4888-478d-9089-6d312b5f270f.0" configVersion="7e9356789969db0cea339d59c90d313d9c7a1397"/>
+		<Metadata name="CommonModule.http_РегламентныеЗадания" id="8f6bf198-28e2-4a83-8cc4-9e77b7c56720" configVersion="af62bd9332c916f9e1a2ab175dc17ba4c94e1e82"/>
+		<Metadata name="CommonModule.http_РегламентныеЗадания.Module" id="8f6bf198-28e2-4a83-8cc4-9e77b7c56720.0" configVersion="24c15c79e431fe20126ee964f04daff41fc38341"/>
+		<Metadata name="CommonModule.http_СерверКлиентСервер" id="46e2820f-6fdc-4854-a0a0-1a8129dde027" configVersion="e83b263f3794770328c0c0e71cc226f356eded42"/>
+		<Metadata name="CommonModule.http_СерверКлиентСервер.Module" id="46e2820f-6fdc-4854-a0a0-1a8129dde027.0" configVersion="50682ac79653c578350e71fd2291e5fb99f51641"/>
+		<Metadata name="CommonModule.http_СерверПереопределяемый" id="6a288e49-0b0e-4f94-ac5f-d54a4200e19b" configVersion="2c953a906dbe743abb2b2731a43676a3631892ce"/>
+		<Metadata name="CommonModule.http_СерверПереопределяемый.Module" id="6a288e49-0b0e-4f94-ac5f-d54a4200e19b.0" configVersion="25a6e08d280384718e83b57174a1966d3e48dd08"/>
+		<Metadata name="CommonModule.http_СерверСлужебный" id="65835b82-33cc-4b60-8ff7-a19c16c8624c" configVersion="f4193a0b033b6226c8c0a68f6c705441c47ef65e"/>
+		<Metadata name="CommonModule.http_СерверСлужебный.Module" id="65835b82-33cc-4b60-8ff7-a19c16c8624c.0" configVersion="a3d313814cb6eff5590574eae3851952b08b53eb"/>
+		<Metadata name="CommonModule.http_СерверСлужебныйПовтИсп" id="e88f3d19-25b5-49b9-a98c-f0682adeccc8" configVersion="4f16c3cfc54966051787d5bae7c35f485a31ca01"/>
+		<Metadata name="CommonModule.http_СерверСлужебныйПовтИсп.Module" id="e88f3d19-25b5-49b9-a98c-f0682adeccc8.0" configVersion="cf32f29e346e4f2e2119456606809b01260fc512"/>
+		<Metadata name="Configuration.http_HTTPСервер" id="5adc534f-abfc-4ce9-9331-b04ccb48187c" configVersion="c5df9d770c616b79bd21c72c1780b98cbf21f6cb"/>
+		<Metadata name="Constant.http_URLGitHubРепозиторий" id="31ffe72b-afff-4d8f-a8dd-0dbaba9e0dc4" configVersion="7160379c3e3f355290258b8477c36ef2acf90204"/>
+		<Metadata name="Constant.http_URLGitHubРепозиторий.ManagerModule" id="31ffe72b-afff-4d8f-a8dd-0dbaba9e0dc4.1" configVersion="d5721f3c08736024c0cd62d62be63525b55012a0"/>
+		<Metadata name="Constant.http_URLGitHubРепозиторий.ValueManagerModule" id="31ffe72b-afff-4d8f-a8dd-0dbaba9e0dc4.0" configVersion="2a006bd38031c49e817701e11420d47f460ac253"/>
+		<Metadata name="Constant.http_ИспользоватьРегламентныеЗадания" id="e4e4e242-b65d-421a-908b-5e078d72f06a" configVersion="a5886adf5c8ba1636551994e8aed919d926bb1de"/>
+		<Metadata name="Constant.http_ИспользоватьРегламентныеЗадания.ManagerModule" id="e4e4e242-b65d-421a-908b-5e078d72f06a.1" configVersion="e7e118159bf409e8596806cefe6d9479852dbc7e"/>
+		<Metadata name="Constant.http_ИспользоватьРегламентныеЗадания.ValueManagerModule" id="e4e4e242-b65d-421a-908b-5e078d72f06a.0" configVersion="08184c54821c5f761ce61adbb10c5c62a8ae5e8a"/>
+		<Metadata name="DataProcessor.http_СамодиагностикаHTTPСервера" id="214836bd-de2b-4247-94e3-89ce9e5c9049" configVersion="e613d1aca591c0a99965927c0220f3081df59399"/>
+		<Metadata name="DataProcessor.http_СамодиагностикаHTTPСервера.Form.Форма" id="58a46ac7-cb53-419c-b436-9166eddc38e9" configVersion="273a9ab8d0b9ef4b20c5c3e5ef774dacf5aa5514"/>
+		<Metadata name="DataProcessor.http_СамодиагностикаHTTPСервера.Form.Форма.Form" id="58a46ac7-cb53-419c-b436-9166eddc38e9.0" configVersion="c3482f9f052b1f1dbf0c11135f563e71faab4037"/>
+		<Metadata name="DataProcessor.http_СамодиагностикаHTTPСервера.ManagerModule" id="214836bd-de2b-4247-94e3-89ce9e5c9049.2" configVersion="52ea0c3ad5540235007d611d6086cf1ffe9f4237"/>
+		<Metadata name="DataProcessor.http_СамодиагностикаHTTPСервера.ObjectModule" id="214836bd-de2b-4247-94e3-89ce9e5c9049.0" configVersion="fba1d0778edf6a3d9e1fa293d73fb44477d0261d"/>
+		<Metadata name="Enum.http_HTTPМетоды" id="6a8fce28-c921-4a66-84ad-f4656189e1e7" configVersion="5a660bf4cf4091c3b7f2ac0f2191615d4527cc14">
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.PATCH" id="177d5700-f32e-4009-a091-a4ab6f3732ff"/>
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.OPTIONS" id="4ccbd48c-aef2-4ddb-aaed-cd5de1847bc1"/>
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.GET" id="67763156-4ef0-4b93-a40a-e49592c886d5"/>
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.HEAD" id="77dc2f07-c19c-42a2-ab6f-ad7049bd35f1"/>
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.PUT" id="8eeb773c-7c62-47e6-a618-b5418a8532ec"/>
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.DELETE" id="aac51bd6-a93b-4a43-9a7f-c886ab8a9e5a"/>
+			<Metadata name="Enum.http_HTTPМетоды.EnumValue.POST" id="abbfb5ef-89bc-438e-b90e-fda85dbc3af8"/>
+		</Metadata>
+		<Metadata name="Enum.http_HTTPМетоды.ManagerModule" id="6a8fce28-c921-4a66-84ad-f4656189e1e7.0" configVersion="e2805d9c0ff1eee68c00841bd45b8e3c3f840132"/>
+		<Metadata name="Enum.http_ТипыВызововJRPC" id="6b19c5cd-b1af-4418-b930-43290a1bc6dc" configVersion="5b5521da9348d3d1760a67eda0f1c713079f9c25">
+			<Metadata name="Enum.http_ТипыВызововJRPC.EnumValue.Процедура" id="6d2b7a02-0526-44e1-bc3d-c6e05d214bf2"/>
+			<Metadata name="Enum.http_ТипыВызововJRPC.EnumValue.Оповещение" id="783d8c61-e924-4420-9ca7-2dffc4c92dba"/>
+			<Metadata name="Enum.http_ТипыВызововJRPC.EnumValue.Функция" id="83d73ad5-2c7b-4c56-9fd9-b982f2a0714f"/>
+		</Metadata>
+		<Metadata name="Enum.http_ТипыВызововJRPC.ManagerModule" id="6b19c5cd-b1af-4418-b930-43290a1bc6dc.0" configVersion="c50df25414d264df3d08272b1df8b7f96df494ea"/>
+		<Metadata name="HTTPService.http_JRPC" id="8cd05e4f-0eed-4dbb-a88b-bbb7f2a1b594" configVersion="3c47f7c3ff92f129c64114a1d378287810514b8e">
+			<Metadata name="HTTPService.http_JRPC.URLTemplate.Call.Method.Post" id="2eddb588-2ed0-4034-8495-21450a84e55b"/>
+			<Metadata name="HTTPService.http_JRPC.URLTemplate.Call" id="74df4ba2-4736-4ec9-8ea3-f874bf05b4f3"/>
+		</Metadata>
+		<Metadata name="HTTPService.http_JRPC.Module" id="8cd05e4f-0eed-4dbb-a88b-bbb7f2a1b594.0" configVersion="10594f8f0275444fd4159de1308db1373e037787"/>
+		<Metadata name="HTTPService.http_Ping" id="0478a979-684f-4e50-b976-001d5caf44b0" configVersion="687068a13bd17773995bbcfedda6bf1a443d73f9">
+			<Metadata name="HTTPService.http_Ping.URLTemplate.Ping" id="942fef46-7a0b-4113-b1ea-5f1350849154"/>
+			<Metadata name="HTTPService.http_Ping.URLTemplate.Ping.Method.Get" id="b0a7f9ef-4c73-4f61-a9be-4c18014f05ce"/>
+		</Metadata>
+		<Metadata name="HTTPService.http_Ping.Module" id="0478a979-684f-4e50-b976-001d5caf44b0.0" configVersion="5480db3392656e88c5aaa058d8fa2416190a7637"/>
+		<Metadata name="HTTPService.http_Swagger" id="157682ba-e3b1-4305-a7af-f4c5f9339a95" configVersion="3c049ae232a904cc7788868df97db31b63cbb848">
+			<Metadata name="HTTPService.http_Swagger.URLTemplate.File" id="05b39e79-a3f8-4ab2-a144-924ca15326e7"/>
+			<Metadata name="HTTPService.http_Swagger.URLTemplate.File.Method.Get" id="c8ff68e6-1b7c-4dc6-87db-4dcd41aa3991"/>
+		</Metadata>
+		<Metadata name="HTTPService.http_Swagger.Module" id="157682ba-e3b1-4305-a7af-f4c5f9339a95.0" configVersion="63fe2c73a7856feec9c0826892cc00a3c86e4948"/>
+		<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов" id="7ae65baf-78ab-436f-b210-251683ec365f" configVersion="e447657117dcb8a26cbe53fc3aedc18f786349ae">
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.ДатаЗапроса" id="1fe9619c-a74e-43b4-a8e1-d913879da81a"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Dimension.Идентификатор" id="29444dce-bca0-4dc9-a5ba-12a1aa2cbcf2"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.Метод" id="37943aa5-bc81-4919-9daa-e1381a359e04"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.Ресурс" id="38177166-33bc-466e-a01d-f5d20dbab57c"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.Сервис" id="4b679ca3-10ec-4dfe-9b5a-c1f3b9965e4c"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.ТекстЗапроса" id="565204d3-7895-4534-b967-37970982dad2"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.ХешЗапроса" id="678f6d0f-a368-4efe-a392-94c13553901b"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.КлючИдемпотентности" id="722436cf-30aa-4228-892a-59fcc4d60cdb"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.Ответ" id="990d92d6-a502-4608-bf3e-3847c7ea8625"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.Запрос" id="9f61da5f-c25c-4101-844a-a613c1b6ad29"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.ТекстОтвета" id="a100b7a5-7777-4bb5-99fc-54dc10e6627a"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.ВремяНачала" id="b1e5f261-2573-4ab3-8168-1299247337e1"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.РазмерОтвета" id="c95e3591-4f73-4aaa-8413-ab5af7b82b6b"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.КодСостояния" id="df5d31ba-5e62-44d9-9a2d-b7a4fb9116c3"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.Длительность" id="ee9e1f17-6e4b-46f7-b9bb-7f3d57daf03c"/>
+			<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.Resource.РазмерЗапроса" id="f820b352-f303-4600-93c0-4bc6fbd3563f"/>
+		</Metadata>
+		<Metadata name="InformationRegister.http_ЖурналВходящихЗапросов.RecordSetModule" id="7ae65baf-78ab-436f-b210-251683ec365f.1" configVersion="45e0110902ab073c70e73f453538e6ac7cf44099"/>
+		<Metadata name="Language.Русский" id="8970f746-9910-4877-b633-5e138e44e445" configVersion="53395daf9ad34067b306e94b0b363efb00b39efe"/>
+		<Metadata name="Role.http_ОсновнаяРоль" id="24059ecf-3c3c-4e0a-a957-88d34ffc2673" configVersion="56f816e2cfd04aef5bfbbe393dc09d4dfd862bb7"/>
+		<Metadata name="ScheduledJob.http_РазблокировкаКонфликтов" id="714cb9bf-3e88-4feb-a305-efa6f4164187" configVersion="afbf12b2679ffda09874cdafd661c7a977418dcc"/>
+		<Metadata name="ScheduledJob.http_СокращениеЖурналов" id="78ae8b2c-a19c-428f-8e5f-0ae6b56d2797" configVersion="3ee863f6c049c8682d07a86a2f45de7b7131b53d"/>
+		<Metadata name="Subsystem.http_HTTPСервер" id="ffa9d309-dca8-4fdc-be43-6fb24339a381" configVersion="185fbbcc1f94277aaef436b977371beec0256ea1"/>
+	</ConfigVersions>
+</ConfigDumpInfo>

@@ -1,5 +1,5 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<Configuration uuid="5adc534f-abfc-4ce9-9331-b04ccb48187c">
 		<InternalInfo>
 			<xr:ContainedObject>
@@ -50,11 +50,9 @@
 				<v8:Value xsi:type="app:ApplicationUsePurpose">PlatformApplication</v8:Value>
 			</UsePurposes>
 			<ScriptVariant>Russian</ScriptVariant>
-			<DefaultRoles>
-				<xr:Item xsi:type="xr:MDObjectRef">Role.http_ОсновнаяРоль</xr:Item>
-			</DefaultRoles>
+			<DefaultRoles />
 			<Vendor>imiron.ru</Vendor>
-			<Version>0.2.4</Version>
+			<Version>0.3.7</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation />
 			<DetailedInformation />
@@ -65,13 +63,20 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>http_HTTPСервер</Subsystem>
-			<Role>http_ОсновнаяРоль</Role>
+			<Role>http_АдминистраторHTTPСервера</Role>
+			<Role>http_ПользовательHTTPAPI</Role>
+			<Role>http_АнонимныйHTTPПотребитель</Role>
+			<CommonTemplate>http_SwaggerUIBundle</CommonTemplate>
+			<CommonTemplate>http_SwaggerUICSS</CommonTemplate>
+			<CommonTemplate>oidc_JwtRsa</CommonTemplate>
+			<CommonTemplate>oidc_ФормаАвторизации</CommonTemplate>
 			<CommonModule>http_HTTPКонвейер</CommonModule>
 			<CommonModule>http_JRPCСервер</CommonModule>
 			<CommonModule>http_JRPCСерверСлужебный</CommonModule>
 			<CommonModule>http_SwaggerГенератор</CommonModule>
 			<CommonModule>http_SwaggerЗапросы</CommonModule>
 			<CommonModule>http_АдаптерЗапросОтветСлужебный</CommonModule>
+			<CommonModule>http_Аутентификация</CommonModule>
 			<CommonModule>http_АутентификацияПереопределяемый</CommonModule>
 			<CommonModule>http_АутентификацияСлужебный</CommonModule>
 			<CommonModule>http_ДемоJRPCHTTPПодсистема</CommonModule>
@@ -81,19 +86,67 @@
 			<CommonModule>http_СерверПереопределяемый</CommonModule>
 			<CommonModule>http_СерверСлужебный</CommonModule>
 			<CommonModule>http_СерверСлужебныйПовтИсп</CommonModule>
-			<CommonModule>http_АвтообновлениеСлужебный</CommonModule><HTTPService>http_JRPC</HTTPService>
+			<CommonModule>http_АвтообновлениеСлужебный</CommonModule>
+			<CommonModule>http_ЖурналСлужебный</CommonModule>
+			<CommonModule>http_ОбновлениеИнформационнойБазы</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTP</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTPПереопределяемый</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTPПовтИсп</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTPСлужебный</CommonModule>
+			<CommonModule>http_НастройкиПубликацийСлужебный</CommonModule>
+			<CommonModule>oidc_АутентификацияПереопределяемый</CommonModule>
+			<CommonModule>oidc_Криптография</CommonModule>
+			<CommonModule>oidc_ПровайдерHTTPПодсистема</CommonModule>
+			<CommonModule>oidc_РаботаСТокенами</CommonModule>
+			<CommonModule>oidc_Служебный</CommonModule>
+			<CommonModule>oidc_ФормаАвторизацииСлужебный</CommonModule>
+			<CommonModule>ПодсистемыКонфигурацииПереопределяемый</CommonModule>
+			<CommonModule>УправлениеДоступомПереопределяемый</CommonModule>
+			<CommonModule>ПользователиПереопределяемый</CommonModule>
+			<CommonModule>oidc_ОбновлениеVRD</CommonModule>
+			<HTTPService>http_JRPC</HTTPService>
+			<HTTPService>http_REST</HTTPService>
 			<HTTPService>http_Ping</HTTPService>
 			<HTTPService>http_Swagger</HTTPService>
+			<HTTPService>http_Аутентификация</HTTPService>
+			<HTTPService>http_АутентификацияСессии</HTTPService>
+			<HTTPService>oidc_CredentialsCheck</HTTPService>
+			<HTTPService>oidc_Provider</HTTPService>
+			<HTTPService>oidc_UserInfo</HTTPService>
 			<ScheduledJob>http_РазблокировкаКонфликтов</ScheduledJob>
 			<ScheduledJob>http_СокращениеЖурналов</ScheduledJob>
+			<ScheduledJob>http_ОчисткаRefreshТокенов</ScheduledJob>
+			<FunctionalOption>oidc_ИспользоватьOIDCПровайдер</FunctionalOption>
+			<CommonCommand>oidc_НастройкиПровайдера</CommonCommand>
 			<Constant>http_URLGitHubРепозиторий</Constant>
 			<Constant>http_ИспользоватьРегламентныеЗадания</Constant>
+			<Constant>http_УровеньЛогирования</Constant>
+			<Constant>oidc_HTMLФормыАвторизации</Constant>
+			<Constant>oidc_URLUserInfo</Constant>
+			<Constant>oidc_URLСервисаПроверкиПароля</Constant>
+			<Constant>oidc_ИспользоватьOIDCПровайдер</Constant>
+			<Constant>oidc_ФорматSubject</Constant>
+			<CommonForm>oidc_НастройкиПровайдера</CommonForm>
 			<Catalog>http_APIКлючи</Catalog>
 			<Catalog>http_HTTPСервисы</Catalog>
+			<Catalog>oidc_КлиентыOIDC</Catalog>
+			<Catalog>oidc_КлючиПодписи</Catalog>
 			<Enum>http_HTTPМетоды</Enum>
 			<Enum>http_ТипыВызововJRPC</Enum>
+			<Enum>http_АлгоритмыПодписи</Enum>
 			<DataProcessor>http_СамодиагностикаHTTPСервера</DataProcessor>
+			<DataProcessor>http_МастерПубликации</DataProcessor>
 			<InformationRegister>http_ЖурналВходящихЗапросов</InformationRegister>
+			<InformationRegister>http_МаршрутыHTTP</InformationRegister>
+			<InformationRegister>http_НастройкиПубликаций</InformationRegister>
+			<InformationRegister>http_СекретыRefreshТокенов</InformationRegister>
+			<InformationRegister>http_ВыданныеRefreshТокены</InformationRegister>
+			<CommonPicture>http_РазделHTTPСервер</CommonPicture>
+			<CommonForm>http_НастройкиСервера</CommonForm>
+			<InformationRegister>oidc_КодыАвторизацииOIDC</InformationRegister>
+			<InformationRegister>oidc_СессииOIDC</InformationRegister>
+			<InformationRegister>oidc_ТокеныOIDC</InformationRegister>
+			<InformationRegister>oidc_ПубликацииVRD</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

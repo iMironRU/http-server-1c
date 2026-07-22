@@ -1,13 +1,16 @@
-///////////////////////////////////////////////////////////////////////////////
+﻿///////////////////////////////////////////////////////////////////////////////
 // http_SwaggerЗапросы
 //
 // Обработчики HTTP-сервиса http_Swagger:
-//   GET /swagger/swagger.json  -> сгенерированная OpenAPI 3.0 спецификация
-//   GET /swagger/              -> Swagger UI (HTML, подгружает swagger-ui с CDN)
-//   GET /swagger/index.html    -> то же
+//   GET /swagger/swagger.json          -> сгенерированная OpenAPI 3.0 спецификация
+//   GET /swagger/                      -> Swagger UI (HTML)
+//   GET /swagger/index.html            -> то же
+//   GET /swagger/swagger-ui.css        -> CSS Swagger UI (из макета, offline)
+//   GET /swagger/swagger-ui-bundle.js  -> JS Swagger UI (из макета, offline)
 //
-// Если потребуется offline UI - в Фазе 6+ добавим макеты с локальной копией
-// swagger-ui-bundle.js / swagger-ui.css.
+// UI работает БЕЗ интернета: ассеты swagger-ui-dist встроены в расширение как
+// макеты ДвоичныеДанные (http_SwaggerUICSS / http_SwaggerUIBundle) и отдаются
+// этим же сервисом. CDN не используется.
 ///////////////////////////////////////////////////////////////////////////////
 
 #Область ПрограммныйИнтерфейс
@@ -32,12 +35,16 @@
 		Возврат ОтветJSON(Запрос);
 	ИначеЕсли ИмяФайла = "" Или ИмяФайла = "index.html" Тогда
 		Возврат ОтветHTML(Запрос);
+	ИначеЕсли ИмяФайла = "swagger-ui.css" Тогда
+		Возврат ОтветАссет("http_SwaggerUICSS", "text/css; charset=utf-8");
+	ИначеЕсли ИмяФайла = "swagger-ui-bundle.js" Тогда
+		Возврат ОтветАссет("http_SwaggerUIBundle", "application/javascript; charset=utf-8");
 	КонецЕсли;
 
 	Ответ = Новый HTTPСервисОтвет(404);
 	http_АдаптерЗапросОтветСлужебный.ОтветУстановитьТипСодержимого(Ответ, "application/json; charset=utf-8");
 	http_АдаптерЗапросОтветСлужебный.ОтветУстановитьТело(Ответ,
-		"{""code"":404,""error"":""Файл не найден"",""details"":""Доступны swagger.json и index.html""}");
+		"{""code"":404,""error"":""Файл не найден"",""details"":""Доступны swagger.json, index.html, swagger-ui.css, swagger-ui-bundle.js""}");
 	Возврат Ответ;
 
 КонецФункции
@@ -62,10 +69,27 @@
 
 КонецФункции
 
+// Отдаёт встроенный ассет Swagger UI (CSS/JS) из макета ДвоичныеДанные.
+//
+// Параметры:
+//  ИмяМакета  - Строка - имя общего макета (http_SwaggerUICSS / http_SwaggerUIBundle).
+//  ТипКонтента - Строка - значение заголовка Content-Type.
+//
+Функция ОтветАссет(ИмяМакета, ТипКонтента)
+
+	Данные = ПолучитьОбщийМакет(ИмяМакета);
+
+	Ответ = Новый HTTPСервисОтвет(200);
+	http_АдаптерЗапросОтветСлужебный.ОтветУстановитьТипСодержимого(Ответ, ТипКонтента);
+	Ответ.УстановитьТелоИзДвоичныхДанных(Данные);
+	Возврат Ответ;
+
+КонецФункции
+
 Функция ОтветHTML(Запрос)
 
 	БазовыйURL = ПолучитьБазовыйURLСервера(Запрос);
-	HTML = ШаблонSwaggerUIHTML(БазовыйURL + "/swagger.json");
+	HTML = ШаблонSwaggerUIHTML(БазовыйURL);
 
 	Ответ = Новый HTTPСервисОтвет(200);
 	http_АдаптерЗапросОтветСлужебный.ОтветУстановитьТипСодержимого(Ответ, "text/html; charset=utf-8");
@@ -90,9 +114,14 @@
 
 КонецФункции
 
-// Минимальная HTML-страница Swagger UI с подгрузкой ресурсов с CDN.
-// Если CDN недоступен (закрытый контур) - в Фазе 6+ добавить локальные макеты.
-Функция ШаблонSwaggerUIHTML(URLСпецификации)
+// HTML-страница Swagger UI. Все ресурсы (CSS/JS/спецификация) грузятся с этого
+// же сервиса - интернет/CDN не требуется (offline, закрытый контур).
+//
+// Параметры:
+//  БазовыйURL - Строка - корень сервиса swagger (без завершающего "/"),
+//               например "http://host/DemoSSL/hs/swagger".
+//
+Функция ШаблонSwaggerUIHTML(БазовыйURL)
 
 	Шаблон =
 	"<!DOCTYPE html>
@@ -100,15 +129,15 @@
 	|<head>
 	|	<meta charset=""UTF-8"">
 	|	<title>http_HTTPСервер - API</title>
-	|	<link rel=""stylesheet"" href=""https://unpkg.com/swagger-ui-dist@5/swagger-ui.css"">
+	|	<link rel=""stylesheet"" href=""%1/swagger-ui.css"">
 	|	<style>body { margin: 0; padding: 0; }</style>
 	|</head>
 	|<body>
 	|	<div id=""swagger-ui""></div>
-	|	<script src=""https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js""></script>
+	|	<script src=""%1/swagger-ui-bundle.js""></script>
 	|	<script>
 	|		window.ui = SwaggerUIBundle({
-	|			url: '%1',
+	|			url: '%1/swagger.json',
 	|			dom_id: '#swagger-ui',
 	|			deepLinking: true,
 	|			tryItOutEnabled: true
@@ -117,7 +146,7 @@
 	|</body>
 	|</html>";
 
-	Возврат СтрШаблон(Шаблон, URLСпецификации);
+	Возврат СтрЗаменить(Шаблон, "%1", БазовыйURL);
 
 КонецФункции
 

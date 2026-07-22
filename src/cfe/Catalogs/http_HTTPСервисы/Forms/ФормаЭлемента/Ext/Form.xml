@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<Autofill>true</Autofill>
+	</AutoCommandBar>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="1">
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="2"/>
+			<ChildItems>
+				<InputField name="Наименование" id="3">
+					<DataPath>Объект.Наименование</DataPath>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="5"/>
+					<ReadOnly>true</ReadOnly>
+				</InputField>
+				<InputField name="Описание" id="6">
+					<DataPath>Объект.Описание</DataPath>
+					<ContextMenu name="ОписаниеКонтекстноеМеню" id="7"/>
+					<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="8"/>
+				</InputField>
+				<CheckBoxField name="Используется" id="9">
+					<DataPath>Объект.Используется</DataPath>
+					<ContextMenu name="ИспользуетсяКонтекстноеМеню" id="10"/>
+					<ExtendedTooltip name="ИспользуетсяРасширеннаяПодсказка" id="11"/>
+				</CheckBoxField>
+				<InputField name="ПолучательТокена" id="12">
+					<DataPath>Объект.ПолучательТокена</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Получатель токена (accessTokenRecipientName)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПолучательТокенаКонтекстноеМеню" id="13"/>
+					<ExtendedTooltip name="ПолучательТокенаРасширеннаяПодсказка" id="14"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЖурналирование" id="15">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Журналирование</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаЖурналированиеРасширеннаяПодсказка" id="16"/>
+			<ChildItems>
+				<CheckBoxField name="Журналирование" id="17">
+					<DataPath>Объект.Журналирование</DataPath>
+					<ContextMenu name="ЖурналированиеКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ЖурналированиеРасширеннаяПодсказка" id="19"/>
+				</CheckBoxField>
+				<CheckBoxField name="РегистрироватьТелоЗапроса" id="20">
+					<DataPath>Объект.РегистрироватьТелоЗапроса</DataPath>
+					<ContextMenu name="РегистрироватьТелоЗапросаКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="РегистрироватьТелоЗапросаРасширеннаяПодсказка" id="22"/>
+				</CheckBoxField>
+				<CheckBoxField name="РегистрироватьТелоОтвета" id="23">
+					<DataPath>Объект.РегистрироватьТелоОтвета</DataPath>
+					<ContextMenu name="РегистрироватьТелоОтветаКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="РегистрироватьТелоОтветаРасширеннаяПодсказка" id="25"/>
+				</CheckBoxField>
+				<InputField name="МаксимальнаяДлинаТелаЗапроса" id="26">
+					<DataPath>Объект.МаксимальнаяДлинаТелаЗапроса</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Максимальная длина тела запроса (0 = без ограничения)</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="МаксимальнаяДлинаТелаЗапросаКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="МаксимальнаяДлинаТелаЗапросаРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ДнейХраненияЗаписейЖурналов" id="29">
+					<DataPath>Объект.ДнейХраненияЗаписейЖурналов</DataPath>
+					<ContextMenu name="ДнейХраненияЗаписейЖурналовКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ДнейХраненияЗаписейЖурналовРасширеннаяПодсказка" id="31"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаИдемпотентность" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Идемпотентность</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаИдемпотентностьРасширеннаяПодсказка" id="33"/>
+			<ChildItems>
+				<CheckBoxField name="ОбеспечениеИдемпотентности" id="34">
+					<DataPath>Объект.ОбеспечениеИдемпотентности</DataPath>
+					<ContextMenu name="ОбеспечениеИдемпотентностиКонтекстноеМеню" id="35"/>
+					<ExtendedTooltip name="ОбеспечениеИдемпотентностиРасширеннаяПодсказка" id="36"/>
+				</CheckBoxField>
+				<InputField name="ИмяЗаголовкаИдемпотентности" id="37">
+					<DataPath>Объект.ИмяЗаголовкаИдемпотентности</DataPath>
+					<ContextMenu name="ИмяЗаголовкаИдемпотентностиКонтекстноеМеню" id="38"/>
+					<ExtendedTooltip name="ИмяЗаголовкаИдемпотентностиРасширеннаяПодсказка" id="39"/>
+				</InputField>
+				<CheckBoxField name="КонтрольКонфликтовЗапросов" id="40">
+					<DataPath>Объект.КонтрольКонфликтовЗапросов</DataPath>
+					<ContextMenu name="КонтрольКонфликтовЗапросовКонтекстноеМеню" id="41"/>
+					<ExtendedTooltip name="КонтрольКонфликтовЗапросовРасширеннаяПодсказка" id="42"/>
+				</CheckBoxField>
+				<InputField name="ПериодГарантированнойРазблокировкиМин" id="43">
+					<DataPath>Объект.ПериодГарантированнойРазблокировкиМин</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Период гарантированной разблокировки, мин</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПериодГарантированнойРазблокировкиМинКонтекстноеМеню" id="44"/>
+					<ExtendedTooltip name="ПериодГарантированнойРазблокировкиМинРасширеннаяПодсказка" id="45"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:CatalogObject.http_HTTPСервисы</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+	</Attributes>
+</Form>
