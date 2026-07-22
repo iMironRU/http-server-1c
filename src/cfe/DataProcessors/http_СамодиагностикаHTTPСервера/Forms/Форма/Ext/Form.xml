@@ -137,6 +137,23 @@
 			<CommandName>Form.Command.СнятьБезопасныйРежим</CommandName>
 			<ExtendedTooltip name="КнопкаСнятьБезопасныйРежимРасширеннаяПодсказка" id="33"/>
 		</Button>
+		<Button name="КнопкаПересобратьМаршруты" id="41">
+			<Type>UsualButton</Type>
+			<CommandName>Form.Command.ПересобратьМаршруты</CommandName>
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Пересобрать маршруты REST</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Принудительно перечитывает хуки регистрации и записывает новый реестр в РС http_МаршрутыHTTP</v8:content>
+				</v8:item>
+			</ToolTip>
+			<ExtendedTooltip name="КнопкаПересобратьМаршрутыРасширеннаяПодсказка" id="42"/>
+		</Button>
 	</ChildItems>
 	<Attributes>
 		<Attribute name="Объект" id="1">
@@ -225,6 +242,9 @@
 		</Command>
 		<Command name="СнятьБезопасныйРежим" id="3">
 			<Action>СнятьБезопасныйРежим</Action>
+		</Command>
+		<Command name="ПересобратьМаршруты" id="4">
+			<Action>ПересобратьМаршруты</Action>
 		</Command>
 	</Commands>
 </Form>
