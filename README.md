@@ -2,6 +2,18 @@
 
 Расширение конфигурации 1С (cfe), стандартизирующее HTTP-сервисы для прикладных подсистем БСП-конфигураций. Целевая платформа — 8.3.27, целевая БСП — УТ 11.5.
 
+## 📚 Документация
+
+- **[docs/README.md](docs/README.md)** — главная страница документации
+- [docs/01-installation.md](docs/01-installation.md) — установка для админа
+- [docs/02-configuration.md](docs/02-configuration.md) — мастер публикации, JWT-секреты, vrd, Apache
+- [docs/03-api-reference.md](docs/03-api-reference.md) — endpoints, примеры curl, Swagger
+- [docs/04-developer-guide.md](docs/04-developer-guide.md) — как подключить свою прикладную подсистему
+- [docs/05-devops.md](docs/05-devops.md) — production-setup, мониторинг
+- [docs/06-troubleshooting.md](docs/06-troubleshooting.md) — типичные грабли
+
+**Загрузить сейчас:** `build/http_HTTPСервер-X.Y.Z.cfe` (последняя стабильная и предыдущая, старые в `build/archive/`).
+
 ## Возможности
 
 - **HTTP-конвейер** (`http_HTTPКонвейер`) — pipeline обработки: CORS → OPTIONS → Auth → авторизация → формат → парсинг → валидация → обработчик → сериализация → лог

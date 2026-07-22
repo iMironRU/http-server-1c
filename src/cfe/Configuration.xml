@@ -50,11 +50,9 @@
 				<v8:Value xsi:type="app:ApplicationUsePurpose">PlatformApplication</v8:Value>
 			</UsePurposes>
 			<ScriptVariant>Russian</ScriptVariant>
-			<DefaultRoles>
-				<xr:Item xsi:type="xr:MDObjectRef">Role.http_ОсновнаяРоль</xr:Item>
-			</DefaultRoles>
+			<DefaultRoles/>
 			<Vendor>imiron.ru</Vendor>
-			<Version>0.2.4</Version>
+			<Version>0.3.7</Version>
 			<DefaultLanguage>Language.Русский</DefaultLanguage>
 			<BriefInformation/>
 			<DetailedInformation/>
@@ -65,13 +63,16 @@
 		<ChildObjects>
 			<Language>Русский</Language>
 			<Subsystem>http_HTTPСервер</Subsystem>
-			<Role>http_ОсновнаяРоль</Role>
+			<Role>http_АдминистраторHTTPСервера</Role>
+			<Role>http_ПользовательHTTPAPI</Role>
+			<Role>http_АнонимныйHTTPПотребитель</Role>
 			<CommonModule>http_HTTPКонвейер</CommonModule>
 			<CommonModule>http_JRPCСервер</CommonModule>
 			<CommonModule>http_JRPCСерверСлужебный</CommonModule>
 			<CommonModule>http_SwaggerГенератор</CommonModule>
 			<CommonModule>http_SwaggerЗапросы</CommonModule>
 			<CommonModule>http_АдаптерЗапросОтветСлужебный</CommonModule>
+			<CommonModule>http_Аутентификация</CommonModule>
 			<CommonModule>http_АутентификацияПереопределяемый</CommonModule>
 			<CommonModule>http_АутентификацияСлужебный</CommonModule>
 			<CommonModule>http_ДемоJRPCHTTPПодсистема</CommonModule>
@@ -82,19 +83,42 @@
 			<CommonModule>http_СерверСлужебный</CommonModule>
 			<CommonModule>http_СерверСлужебныйПовтИсп</CommonModule>
 			<CommonModule>http_АвтообновлениеСлужебный</CommonModule>
+			<CommonModule>http_ЖурналСлужебный</CommonModule>
+			<CommonModule>http_ОбновлениеИнформационнойБазы</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTP</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTPПереопределяемый</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTPПовтИсп</CommonModule>
+			<CommonModule>http_МаршрутизацияHTTPСлужебный</CommonModule>
+			<CommonModule>http_НастройкиПубликацийСлужебный</CommonModule>
+			<CommonModule>ПодсистемыКонфигурацииПереопределяемый</CommonModule>
+			<CommonModule>УправлениеДоступомПереопределяемый</CommonModule>
+			<CommonModule>ПользователиПереопределяемый</CommonModule>
 			<HTTPService>http_JRPC</HTTPService>
+			<HTTPService>http_REST</HTTPService>
 			<HTTPService>http_Ping</HTTPService>
 			<HTTPService>http_Swagger</HTTPService>
+			<HTTPService>http_Аутентификация</HTTPService>
+			<HTTPService>http_АутентификацияСессии</HTTPService>
 			<ScheduledJob>http_РазблокировкаКонфликтов</ScheduledJob>
 			<ScheduledJob>http_СокращениеЖурналов</ScheduledJob>
+			<ScheduledJob>http_ОчисткаRefreshТокенов</ScheduledJob>
 			<Constant>http_URLGitHubРепозиторий</Constant>
 			<Constant>http_ИспользоватьРегламентныеЗадания</Constant>
+			<Constant>http_УровеньЛогирования</Constant>
 			<Catalog>http_APIКлючи</Catalog>
 			<Catalog>http_HTTPСервисы</Catalog>
 			<Enum>http_HTTPМетоды</Enum>
 			<Enum>http_ТипыВызововJRPC</Enum>
+			<Enum>http_АлгоритмыПодписи</Enum>
 			<DataProcessor>http_СамодиагностикаHTTPСервера</DataProcessor>
+			<DataProcessor>http_МастерПубликации</DataProcessor>
 			<InformationRegister>http_ЖурналВходящихЗапросов</InformationRegister>
+			<InformationRegister>http_МаршрутыHTTP</InformationRegister>
+			<InformationRegister>http_НастройкиПубликаций</InformationRegister>
+			<InformationRegister>http_СекретыRefreshТокенов</InformationRegister>
+			<InformationRegister>http_ВыданныеRefreshТокены</InformationRegister>
+			<CommonPicture>http_РазделHTTPСервер</CommonPicture>
+			<CommonForm>http_НастройкиСервера</CommonForm>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
