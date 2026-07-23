@@ -1,0 +1,380 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Title>
+		<v8:item>
+			<v8:lang>ru</v8:lang>
+			<v8:content>Заявка на доступ к личному кабинету</v8:content>
+		</v8:item>
+	</Title>
+	<AutoTitle>false</AutoTitle>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаОдобрить" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Одобрить</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Одобрить и создать доступ</v8:content>
+					</v8:item>
+				</Title>
+				<DefaultButton>true</DefaultButton>
+				<ExtendedTooltip name="КнопкаОдобритьРасширеннаяПодсказка" id="2"/>
+			</Button>
+			<Button name="КнопкаОтклонить" id="3">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Отклонить</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Отклонить</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="КнопкаОтклонитьРасширеннаяПодсказка" id="4"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<Events>
+		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
+		<Event name="OnReadAtServer">ПриЧтенииНаСервере</Event>
+	</Events>
+	<ChildItems>
+		<UsualGroup name="ГруппаШапка" id="5">
+			<Group>Horizontal</Group>
+			<ShowTitle>false</ShowTitle>
+			<ExtendedTooltip name="ГруппаШапкаРасширеннаяПодсказка" id="6"/>
+			<ChildItems>
+				<InputField name="Номер" id="7">
+					<DataPath>Объект.Номер</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Номер</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НомерКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="9"/>
+				</InputField>
+				<InputField name="Дата" id="10">
+					<DataPath>Объект.Дата</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>от</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="12"/>
+				</InputField>
+				<InputField name="Статус" id="13">
+					<DataPath>Объект.Статус</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Статус</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="СтатусКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="СтатусРасширеннаяПодсказка" id="15"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЗаявитель" id="16">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Что прислал заявитель</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаЗаявительРасширеннаяПодсказка" id="17"/>
+			<ChildItems>
+				<LabelDecoration name="ПояснениеЗаявитель" id="18">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Данные пришли с публичной страницы и не редактируются.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеЗаявительКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="ПояснениеЗаявительРасширеннаяПодсказка" id="20"/>
+				</LabelDecoration>
+				<InputField name="Организация" id="21">
+					<DataPath>Объект.Организация</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="23"/>
+				</InputField>
+				<InputField name="ИНН" id="24">
+					<DataPath>Объект.ИНН</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>ИНН</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ИННКонтекстноеМеню" id="25"/>
+					<ExtendedTooltip name="ИННРасширеннаяПодсказка" id="26"/>
+				</InputField>
+				<InputField name="Email" id="27">
+					<DataPath>Объект.Email</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Email (станет логином)</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="EmailКонтекстноеМеню" id="28"/>
+					<ExtendedTooltip name="EmailРасширеннаяПодсказка" id="29"/>
+				</InputField>
+				<InputField name="Телефон" id="30">
+					<DataPath>Объект.Телефон</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Телефон</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ТелефонКонтекстноеМеню" id="31"/>
+					<ExtendedTooltip name="ТелефонРасширеннаяПодсказка" id="32"/>
+				</InputField>
+				<InputField name="КомментарийЗаявителя" id="33">
+					<DataPath>Объект.КомментарийЗаявителя</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий заявителя</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<TitleLocation>Top</TitleLocation>
+					<MultiLine>true</MultiLine>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="КомментарийЗаявителяКонтекстноеМеню" id="34"/>
+					<ExtendedTooltip name="КомментарийЗаявителяРасширеннаяПодсказка" id="35"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаОбработка" id="36">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Обработка</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаОбработкаРасширеннаяПодсказка" id="37"/>
+			<ChildItems>
+				<InputField name="Партнер" id="38">
+					<DataPath>Объект.Партнер</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Партнёр</v8:content>
+						</v8:item>
+					</Title>
+					<ChoiceButton>true</ChoiceButton>
+					<ClearButton>true</ClearButton>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ПартнерКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ПартнерРасширеннаяПодсказка" id="40">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>С каким партнёром связывается заявка. Выберите существующего или заведите нового — внешний пользователь создаётся именно для него и будет видеть в кабинете его данные.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</InputField>
+				<InputField name="ВнешнийПользователь" id="41">
+					<DataPath>Объект.ВнешнийПользователь</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Внешний пользователь</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ВнешнийПользовательКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ВнешнийПользовательРасширеннаяПодсказка" id="43"/>
+				</InputField>
+				<InputField name="КомментарийМенеджера" id="44">
+					<DataPath>Объект.КомментарийМенеджера</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Комментарий менеджера</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
+					<MultiLine>true</MultiLine>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<Height>2</Height>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="КомментарийМенеджераКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="КомментарийМенеджераРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ДатаОбработки" id="47">
+					<DataPath>Объект.ДатаОбработки</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Обработана</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ДатаОбработкиКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ДатаОбработкиРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="Обработал" id="50">
+					<DataPath>Объект.Обработал</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Кем</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<ContextMenu name="ОбработалКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ОбработалРасширеннаяПодсказка" id="52"/>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаРезультат" id="53">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Учётные данные</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<Visible>false</Visible>
+			<ExtendedTooltip name="ГруппаРезультатРасширеннаяПодсказка" id="54"/>
+			<ChildItems>
+				<LabelDecoration name="ПояснениеРезультат" id="55">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пароль показывается один раз — передайте его заявителю сами.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеРезультатКонтекстноеМеню" id="56"/>
+					<ExtendedTooltip name="ПояснениеРезультатРасширеннаяПодсказка" id="57"/>
+				</LabelDecoration>
+				<InputField name="ВыданныйЛогин" id="58">
+					<DataPath>ВыданныйЛогин</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Логин</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ВыданныйЛогинКонтекстноеМеню" id="59"/>
+					<ExtendedTooltip name="ВыданныйЛогинРасширеннаяПодсказка" id="60"/>
+				</InputField>
+				<InputField name="ВыданныйПароль" id="61">
+					<DataPath>ВыданныйПароль</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Пароль</v8:content>
+						</v8:item>
+					</Title>
+					<ReadOnly>true</ReadOnly>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ВыданныйПарольКонтекстноеМеню" id="62"/>
+					<ExtendedTooltip name="ВыданныйПарольРасширеннаяПодсказка" id="63"/>
+				</InputField>
+				<LabelDecoration name="СостояниеПочты" id="64">
+					<ContextMenu name="СостояниеПочтыКонтекстноеМеню" id="65"/>
+					<ExtendedTooltip name="СостояниеПочтыРасширеннаяПодсказка" id="66"/>
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="67">
+			<Type>
+				<v8:Type>cfg:DocumentObject.cm_ЗаявкаНаДоступ</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+			<SavedData>true</SavedData>
+		</Attribute>
+		<Attribute name="ВыданныйЛогин" id="68">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выданный логин</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>100</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВыданныйПароль" id="69">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выданный пароль</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>50</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="Одобрить" id="70">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Одобрить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Одобрить</Action>
+		</Command>
+		<Command name="Отклонить" id="71">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Отклонить</v8:content>
+				</v8:item>
+			</Title>
+			<Action>Отклонить</Action>
+		</Command>
+	</Commands>
+</Form>
