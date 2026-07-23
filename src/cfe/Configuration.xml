@@ -104,6 +104,7 @@
 			<CommonModule>УправлениеДоступомПереопределяемый</CommonModule>
 			<CommonModule>ПользователиПереопределяемый</CommonModule>
 			<CommonModule>oidc_ОбновлениеVRD</CommonModule>
+			<CommonModule>oidc_РегистрацияHTTPПодсистема</CommonModule>
 			<HTTPService>http_JRPC</HTTPService>
 			<HTTPService>http_REST</HTTPService>
 			<HTTPService>http_Ping</HTTPService>
@@ -149,6 +150,7 @@
 			<InformationRegister>oidc_СессииOIDC</InformationRegister>
 			<InformationRegister>oidc_ТокеныOIDC</InformationRegister>
 			<InformationRegister>oidc_ПубликацииVRD</InformationRegister>
+			<InformationRegister>oidc_РеквизитыКонтрагентов</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
