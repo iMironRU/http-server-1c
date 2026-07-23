@@ -105,6 +105,7 @@
 			<CommonModule>ПользователиПереопределяемый</CommonModule>
 			<CommonModule>oidc_ОбновлениеVRD</CommonModule>
 			<CommonModule>oidc_РегистрацияHTTPПодсистема</CommonModule>
+			<CommonModule>cm_ЛичныйКабинетHTTPПодсистема</CommonModule>
 			<HTTPService>http_JRPC</HTTPService>
 			<HTTPService>http_REST</HTTPService>
 			<HTTPService>http_Ping</HTTPService>
@@ -137,6 +138,7 @@
 			<Enum>http_HTTPМетоды</Enum>
 			<Enum>http_ТипыВызововJRPC</Enum>
 			<Enum>http_АлгоритмыПодписи</Enum>
+			<Enum>cm_СтатусыЗаявокНаДоступ</Enum>
 			<DataProcessor>http_СамодиагностикаHTTPСервера</DataProcessor>
 			<DataProcessor>http_МастерПубликации</DataProcessor>
 			<InformationRegister>http_ЖурналВходящихЗапросов</InformationRegister>
@@ -151,6 +153,7 @@
 			<InformationRegister>oidc_ТокеныOIDC</InformationRegister>
 			<InformationRegister>oidc_ПубликацииVRD</InformationRegister>
 			<InformationRegister>oidc_РеквизитыКонтрагентов</InformationRegister>
+			<Document>cm_ЗаявкаНаДоступ</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
