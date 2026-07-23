@@ -59,42 +59,64 @@
 			<ChildItems>
 				<LabelField name="Наименование" id="14">
 					<DataPath>Список.Description</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Приложение</v8:content>
+						</v8:item>
+					</Title>
 					<ContextMenu name="НаименованиеКонтекстноеМеню" id="15"/>
 					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="16"/>
 				</LabelField>
 				<LabelField name="client_id" id="17">
 					<DataPath>Список.client_id</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>client_id</v8:content>
+						</v8:item>
+					</Title>
 					<ContextMenu name="client_idКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="client_idРасширеннаяПодсказка" id="19"/>
 				</LabelField>
-				<LabelField name="redirect_uri" id="23">
+				<LabelField name="redirect_uri" id="20">
 					<DataPath>Список.redirect_uri</DataPath>
-					<ContextMenu name="redirect_uriКонтекстноеМеню" id="24"/>
-					<ExtendedTooltip name="redirect_uriРасширеннаяПодсказка" id="25"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>redirect_uri</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="redirect_uriКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="redirect_uriРасширеннаяПодсказка" id="22"/>
 				</LabelField>
-				<LabelField name="Активен" id="26">
+				<LabelField name="Активен" id="23">
 					<DataPath>Список.Активен</DataPath>
-					<ContextMenu name="АктивенКонтекстноеМеню" id="27"/>
-					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="28"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активен</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="АктивенКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="25"/>
 				</LabelField>
-				<LabelField name="Описание" id="29">
+				<LabelField name="Описание" id="26">
 					<DataPath>Список.Описание</DataPath>
-					<ContextMenu name="ОписаниеКонтекстноеМеню" id="30"/>
-					<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="31"/>
-				</LabelField>
-				<LabelField name="Ссылка" id="32">
-					<DataPath>Список.Ref</DataPath>
-					<UserVisible>
-						<xr:Common>false</xr:Common>
-					</UserVisible>
-					<ContextMenu name="СсылкаКонтекстноеМеню" id="33"/>
-					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="34"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОписаниеКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="28"/>
 				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
 	<Attributes>
-		<Attribute name="Список" id="35">
+		<Attribute name="Список" id="29">
 			<Type>
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>

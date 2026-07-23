@@ -9,7 +9,17 @@
 	<AutoTitle>false</AutoTitle>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
 	<ChildItems>
-		<Table name="Список" id="1">
+		<LabelDecoration name="ПояснениеСписок" id="1">
+			<Title formatted="false">
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Активен — им подписываются новые токены. Выводится — остаётся в /jwks.json, чтобы можно было проверить ранее выданные токены.</v8:content>
+				</v8:item>
+			</Title>
+			<ContextMenu name="ПояснениеСписокКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="ПояснениеСписокРасширеннаяПодсказка" id="3"/>
+		</LabelDecoration>
+		<Table name="Список" id="4">
 			<DataPath>Список</DataPath>
 			<CommandBarLocation>None</CommandBarLocation>
 			<RowPictureDataPath>Список.DefaultPicture</RowPictureDataPath>
@@ -27,89 +37,96 @@
 			<AllowRootChoice>false</AllowRootChoice>
 			<UpdateOnDataChange>Auto</UpdateOnDataChange>
 			<AllowGettingCurrentRowURL>true</AllowGettingCurrentRowURL>
-			<ContextMenu name="СписокКонтекстноеМеню" id="2"/>
-			<AutoCommandBar name="СписокКоманднаяПанель" id="3">
+			<ContextMenu name="СписокКонтекстноеМеню" id="5"/>
+			<AutoCommandBar name="СписокКоманднаяПанель" id="6">
 				<Autofill>false</Autofill>
 			</AutoCommandBar>
-			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="4"/>
-			<SearchStringAddition name="СписокСтрокаПоиска" id="5">
+			<ExtendedTooltip name="СписокРасширеннаяПодсказка" id="7"/>
+			<SearchStringAddition name="СписокСтрокаПоиска" id="8">
 				<AdditionSource>
 					<Item>Список</Item>
 					<Type>SearchStringRepresentation</Type>
 				</AdditionSource>
-				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="6"/>
-				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="7"/>
+				<ContextMenu name="СписокСтрокаПоискаКонтекстноеМеню" id="9"/>
+				<ExtendedTooltip name="СписокСтрокаПоискаРасширеннаяПодсказка" id="10"/>
 			</SearchStringAddition>
-			<ViewStatusAddition name="СписокСостояниеПросмотра" id="8">
+			<ViewStatusAddition name="СписокСостояниеПросмотра" id="11">
 				<AdditionSource>
 					<Item>Список</Item>
 					<Type>ViewStatusRepresentation</Type>
 				</AdditionSource>
-				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="9"/>
-				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="10"/>
+				<ContextMenu name="СписокСостояниеПросмотраКонтекстноеМеню" id="12"/>
+				<ExtendedTooltip name="СписокСостояниеПросмотраРасширеннаяПодсказка" id="13"/>
 			</ViewStatusAddition>
-			<SearchControlAddition name="СписокУправлениеПоиском" id="11">
+			<SearchControlAddition name="СписокУправлениеПоиском" id="14">
 				<AdditionSource>
 					<Item>Список</Item>
 					<Type>SearchControl</Type>
 				</AdditionSource>
-				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="12"/>
-				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="13"/>
+				<ContextMenu name="СписокУправлениеПоискомКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="СписокУправлениеПоискомРасширеннаяПодсказка" id="16"/>
 			</SearchControlAddition>
 			<ChildItems>
-				<LabelField name="Наименование" id="14">
-					<DataPath>Список.Description</DataPath>
-					<ContextMenu name="НаименованиеКонтекстноеМеню" id="15"/>
-					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="16"/>
-				</LabelField>
 				<LabelField name="Код" id="17">
 					<DataPath>Список.Code</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>kid (отпечаток RFC 7638)</v8:content>
+						</v8:item>
+					</Title>
 					<ContextMenu name="КодКонтекстноеМеню" id="18"/>
 					<ExtendedTooltip name="КодРасширеннаяПодсказка" id="19"/>
 				</LabelField>
-				<LabelField name="private_pem" id="20">
-					<DataPath>Список.private_pem</DataPath>
-					<ContextMenu name="private_pemКонтекстноеМеню" id="21"/>
-					<ExtendedTooltip name="private_pemРасширеннаяПодсказка" id="22"/>
+				<LabelField name="Наименование" id="20">
+					<DataPath>Список.Description</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Наименование</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="21"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="22"/>
 				</LabelField>
-				<LabelField name="public_pem" id="23">
-					<DataPath>Список.public_pem</DataPath>
-					<ContextMenu name="public_pemКонтекстноеМеню" id="24"/>
-					<ExtendedTooltip name="public_pemРасширеннаяПодсказка" id="25"/>
-				</LabelField>
-				<LabelField name="jwk_json" id="26">
-					<DataPath>Список.jwk_json</DataPath>
-					<ContextMenu name="jwk_jsonКонтекстноеМеню" id="27"/>
-					<ExtendedTooltip name="jwk_jsonРасширеннаяПодсказка" id="28"/>
-				</LabelField>
-				<LabelField name="ДатаГенерации" id="29">
+				<LabelField name="ДатаГенерации" id="23">
 					<DataPath>Список.ДатаГенерации</DataPath>
-					<ContextMenu name="ДатаГенерацииКонтекстноеМеню" id="30"/>
-					<ExtendedTooltip name="ДатаГенерацииРасширеннаяПодсказка" id="31"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сгенерирован</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ДатаГенерацииКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ДатаГенерацииРасширеннаяПодсказка" id="25"/>
 				</LabelField>
-				<LabelField name="Активен" id="32">
+				<LabelField name="Активен" id="26">
 					<DataPath>Список.Активен</DataPath>
-					<ContextMenu name="АктивенКонтекстноеМеню" id="33"/>
-					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="34"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Активен</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="АктивенКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="28"/>
 				</LabelField>
-				<LabelField name="Выводится" id="35">
+				<LabelField name="Выводится" id="29">
 					<DataPath>Список.Выводится</DataPath>
-					<ContextMenu name="ВыводитсяКонтекстноеМеню" id="36"/>
-					<ExtendedTooltip name="ВыводитсяРасширеннаяПодсказка" id="37"/>
-				</LabelField>
-				<LabelField name="Ссылка" id="38">
-					<DataPath>Список.Ref</DataPath>
-					<UserVisible>
-						<xr:Common>false</xr:Common>
-					</UserVisible>
-					<ContextMenu name="СсылкаКонтекстноеМеню" id="39"/>
-					<ExtendedTooltip name="СсылкаРасширеннаяПодсказка" id="40"/>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>В JWKS</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВыводитсяКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ВыводитсяРасширеннаяПодсказка" id="31"/>
 				</LabelField>
 			</ChildItems>
 		</Table>
 	</ChildItems>
 	<Attributes>
-		<Attribute name="Список" id="41">
+		<Attribute name="Список" id="32">
 			<Type>
 				<v8:Type>cfg:DynamicList</v8:Type>
 			</Type>
