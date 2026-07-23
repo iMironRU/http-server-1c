@@ -118,6 +118,7 @@
 			<ScheduledJob>http_ОчисткаRefreshТокенов</ScheduledJob>
 			<FunctionalOption>oidc_ИспользоватьOIDCПровайдер</FunctionalOption>
 			<CommonCommand>oidc_НастройкиПровайдера</CommonCommand>
+			<CommonCommand>http_НастройкиСервера</CommonCommand>
 			<Constant>http_URLGitHubРепозиторий</Constant>
 			<Constant>http_ИспользоватьРегламентныеЗадания</Constant>
 			<Constant>http_УровеньЛогирования</Constant>

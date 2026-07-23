@@ -31,11 +31,9 @@
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.http_НастройкиПубликаций</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.http_СекретыRefreshТокенов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.http_ВыданныеRefreshТокены</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Constant.http_URLGitHubРепозиторий</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Constant.http_ИспользоватьРегламентныеЗадания</xr:Item>
-				<xr:Item xsi:type="xr:MDObjectRef">Constant.http_УровеньЛогирования</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.http_МастерПубликации</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">DataProcessor.http_СамодиагностикаHTTPСервера</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.http_НастройкиСервера</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.http_НастройкиСервера</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonCommand.oidc_НастройкиПровайдера</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">CommonForm.oidc_НастройкиПровайдера</xr:Item>
