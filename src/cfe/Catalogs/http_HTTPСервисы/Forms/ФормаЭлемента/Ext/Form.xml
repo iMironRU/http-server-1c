@@ -65,11 +65,21 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Максимальная длина тела запроса (0 = без ограничения)</v8:content>
+							<v8:content>Максимальная длина тела запроса</v8:content>
 						</v8:item>
 					</Title>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
 					<ContextMenu name="МаксимальнаяДлинаТелаЗапросаКонтекстноеМеню" id="27"/>
-					<ExtendedTooltip name="МаксимальнаяДлинаТелаЗапросаРасширеннаяПодсказка" id="28"/>
+					<ExtendedTooltip name="МаксимальнаяДлинаТелаЗапросаРасширеннаяПодсказка" id="28">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>0 — без ограничения.
+
+Запрос с телом больше указанного отклоняется до вызова обработчика. Ограничение имеет смысл ставить на сервисы, принимающие данные извне, чтобы одиночный большой запрос не занимал рабочий процесс.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</InputField>
 				<InputField name="ДнейХраненияЗаписейЖурналов" id="29">
 					<DataPath>Объект.ДнейХраненияЗаписейЖурналов</DataPath>

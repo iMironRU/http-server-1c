@@ -35,22 +35,45 @@
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Уровень логирования (0=Ошибки, 1=Предупреждения, 2=Информация, 3=Отладка)</v8:content>
+							<v8:content>Уровень логирования</v8:content>
 						</v8:item>
 					</Title>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
 					<ContextMenu name="УровеньЛогированияКонтекстноеМеню" id="12"/>
-					<ExtendedTooltip name="УровеньЛогированияРасширеннаяПодсказка" id="13"/>
+					<ExtendedTooltip name="УровеньЛогированияРасширеннаяПодсказка" id="13">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>0 — только ошибки.
+1 — ошибки и предупреждения.
+2 — информационные сообщения.
+3 — отладка, максимально подробно.
+
+Уровень задаёт, что попадает в журнал регистрации. На объём записей в регистре «Журнал входящих HTTP-запросов» он не влияет — тот настраивается отдельно, у каждого сервиса.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</InputField>
 				<CheckBoxField name="ИспользоватьРегламентныеЗадания" id="14">
 					<DataPath>ИспользоватьРегламентныеЗадания</DataPath>
 					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Запускать регламентные задания (сокращение журналов, очистка refresh-токенов)</v8:content>
+							<v8:content>Запускать регламентные задания</v8:content>
 						</v8:item>
 					</Title>
+					<ToolTipRepresentation>Button</ToolTipRepresentation>
 					<ContextMenu name="ИспользоватьРегламентныеЗаданияКонтекстноеМеню" id="15"/>
-					<ExtendedTooltip name="ИспользоватьРегламентныеЗаданияРасширеннаяПодсказка" id="16"/>
+					<ExtendedTooltip name="ИспользоватьРегламентныеЗаданияРасширеннаяПодсказка" id="16">
+						<Title>
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Фоновое обслуживание сервера: сокращение журналов по сроку хранения, очистка истёкших refresh-токенов, разблокировка зависших конфликтов запросов.
+
+Выключать имеет смысл только на время разбора инцидента, когда журнал нужен целиком. При постоянно выключенных заданиях журнал растёт без ограничений.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</CheckBoxField>
 			</ChildItems>
 		</UsualGroup>
