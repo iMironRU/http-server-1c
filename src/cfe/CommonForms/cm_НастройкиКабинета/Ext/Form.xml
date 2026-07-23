@@ -19,7 +19,7 @@
 					</v8:item>
 				</Title>
 				<DefaultButton>true</DefaultButton>
-				<ExtendedTooltip name="КнопкаЗаписатьРасширеннаяПодсказка" id="2"/>
+				<ExtendedTooltip name="КнопкаЗаписатьРасширеннаяПодсказка" id="2" />
 			</Button>
 			<Button name="КнопкаПроверить" id="3">
 				<Type>CommandBarButton</Type>
@@ -30,7 +30,7 @@
 						<v8:content>Проверить готовность почты</v8:content>
 					</v8:item>
 				</Title>
-				<ExtendedTooltip name="КнопкаПроверитьРасширеннаяПодсказка" id="4"/>
+				<ExtendedTooltip name="КнопкаПроверитьРасширеннаяПодсказка" id="4" />
 			</Button>
 		</ChildItems>
 	</AutoCommandBar>
@@ -47,13 +47,13 @@
 			</Title>
 			<Group>Vertical</Group>
 			<Representation>WeakSeparation</Representation>
-			<ExtendedTooltip name="ГруппаКаталогРасширеннаяПодсказка" id="6"/>
+			<ExtendedTooltip name="ГруппаКаталогРасширеннаяПодсказка" id="6" />
 			<ChildItems>
 				<CheckBoxField name="ВыгружатьВсё" id="7">
 					<DataPath>ВыгружатьВсё</DataPath>
 					<CheckBoxType>Auto</CheckBoxType>
 					<TitleLocation>Right</TitleLocation>
-					<ContextMenu name="ВыгружатьВсёКонтекстноеМеню" id="8"/>
+					<ContextMenu name="ВыгружатьВсёКонтекстноеМеню" id="8" />
 					<ExtendedTooltip name="ВыгружатьВсёРасширеннаяПодсказка" id="9">
 						<Title formatted="false">
 							<v8:item>
@@ -70,8 +70,8 @@
 							<v8:content>Снимите флаг, чтобы отдавать не весь каталог, а только отмеченные позиции и группы.</v8:content>
 						</v8:item>
 					</Title>
-					<ContextMenu name="ПояснениеОтборКонтекстноеМеню" id="11"/>
-					<ExtendedTooltip name="ПояснениеОтборРасширеннаяПодсказка" id="12"/>
+					<ContextMenu name="ПояснениеОтборКонтекстноеМеню" id="11" />
+					<ExtendedTooltip name="ПояснениеОтборРасширеннаяПодсказка" id="12" />
 				</LabelDecoration>
 				<InputField name="ВидЦены" id="13">
 					<DataPath>ВидЦены</DataPath>
@@ -85,7 +85,7 @@
 					<ClearButton>true</ClearButton>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<HorizontalStretch>true</HorizontalStretch>
-					<ContextMenu name="ВидЦеныКонтекстноеМеню" id="14"/>
+					<ContextMenu name="ВидЦеныКонтекстноеМеню" id="14" />
 					<ExtendedTooltip name="ВидЦеныРасширеннаяПодсказка" id="15">
 						<Title formatted="false">
 							<v8:item>
@@ -106,7 +106,7 @@
 			</Title>
 			<Group>Vertical</Group>
 			<Representation>WeakSeparation</Representation>
-			<ExtendedTooltip name="ГруппаПочтаРасширеннаяПодсказка" id="17"/>
+			<ExtendedTooltip name="ГруппаПочтаРасширеннаяПодсказка" id="17" />
 			<ChildItems>
 				<InputField name="УчетнаяЗапись" id="18">
 					<DataPath>УчетнаяЗапись</DataPath>
@@ -120,7 +120,7 @@
 					<ClearButton>true</ClearButton>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<HorizontalStretch>true</HorizontalStretch>
-					<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="19"/>
+					<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="19" />
 					<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="20">
 						<Title formatted="false">
 							<v8:item>
@@ -131,8 +131,94 @@
 					</ExtendedTooltip>
 				</InputField>
 				<LabelDecoration name="СостояниеПочты" id="21">
-					<ContextMenu name="СостояниеПочтыКонтекстноеМеню" id="22"/>
-					<ExtendedTooltip name="СостояниеПочтыРасширеннаяПодсказка" id="23"/>
+					<ContextMenu name="СостояниеПочтыКонтекстноеМеню" id="22" />
+					<ExtendedTooltip name="СостояниеПочтыРасширеннаяПодсказка" id="23" />
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаДоступ" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Права доступа к API</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаДоступРасширеннаяПодсказка" id="25" />
+			<ChildItems>
+				<InputField name="ГруппаДоступа" id="26">
+					<DataPath>ГруппаДоступа</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Группа доступа</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ГруппаДоступаКонтекстноеМеню" id="27" />
+					<ExtendedTooltip name="ГруппаДоступаРасширеннаяПодсказка" id="28" />
+				</InputField>
+				<LabelDecoration name="ПояснениеДоступа" id="29">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Внешние пользователи получают права только через группу доступа. Заведите группу с профилем, включающим роль «Пользователь HTTP API», и укажите её здесь.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеДоступаКонтекстноеМеню" id="30" />
+					<ExtendedTooltip name="ПояснениеДоступаРасширеннаяПодсказка" id="31" />
+				</LabelDecoration>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаЗаказы" id="32">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заказы из кабинета</v8:content>
+				</v8:item>
+			</Title>
+			<ExtendedTooltip name="ГруппаЗаказыРасширеннаяПодсказка" id="33" />
+			<ChildItems>
+				<InputField name="Организация" id="34">
+					<DataPath>Организация</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ОрганизацияКонтекстноеМеню" id="35" />
+					<ExtendedTooltip name="ОрганизацияРасширеннаяПодсказка" id="36" />
+				</InputField>
+				<InputField name="Склад" id="37">
+					<DataPath>Склад</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Склад</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="СкладКонтекстноеМеню" id="38" />
+					<ExtendedTooltip name="СкладРасширеннаяПодсказка" id="39" />
+				</InputField>
+				<InputField name="Подразделение" id="40">
+					<DataPath>Подразделение</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Подразделение</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПодразделениеКонтекстноеМеню" id="41" />
+					<ExtendedTooltip name="ПодразделениеРасширеннаяПодсказка" id="42" />
+				</InputField>
+				<LabelDecoration name="ПояснениеЗаказы" id="43">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Организация и склад обязательны — без них заказ из кабинета создать нельзя.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеЗаказыКонтекстноеМеню" id="44" />
+					<ExtendedTooltip name="ПояснениеЗаказыРасширеннаяПодсказка" id="45" />
 				</LabelDecoration>
 			</ChildItems>
 		</UsualGroup>
@@ -169,6 +255,26 @@
 			</Title>
 			<Type>
 				<v8:Type>cfg:CatalogRef.УчетныеЗаписиЭлектроннойПочты</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ГруппаДоступа" id="27">
+			<Type>
+				<v8:Type>cfg:CatalogRef.ГруппыДоступа</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Организация" id="28">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Организации</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Склад" id="29">
+			<Type>
+				<v8:Type>cfg:CatalogRef.Склады</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="Подразделение" id="30">
+			<Type>
+				<v8:Type>cfg:CatalogRef.СтруктураПредприятия</v8:Type>
 			</Type>
 		</Attribute>
 	</Attributes>

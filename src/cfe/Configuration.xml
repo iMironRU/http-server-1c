@@ -137,6 +137,7 @@
 			<Constant>cm_ОрганизацияЗаказов</Constant>
 			<Constant>cm_СкладЗаказов</Constant>
 			<Constant>cm_ПодразделениеЗаказов</Constant>
+			<Constant>cm_ГруппаДоступаКабинета</Constant>
 			<CommonForm>cm_НастройкиКабинета</CommonForm>
 			<CommonForm>oidc_НастройкиПровайдера</CommonForm>
 			<Catalog>http_APIКлючи</Catalog>
