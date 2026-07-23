@@ -183,6 +183,17 @@
 			<ShowTitle>true</ShowTitle>
 			<ExtendedTooltip name="ГруппаКлючиРасширеннаяПодсказка" id="31"/>
 			<ChildItems>
+				<InputField name="ВремяЖизниТокена" id="60">
+					<DataPath>ВремяЖизниТокена</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Время жизни access-токена, сек</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ВремяЖизниТокенаКонтекстноеМеню" id="61"/>
+					<ExtendedTooltip name="ВремяЖизниТокенаРасширеннаяПодсказка" id="62"/>
+				</InputField>
 				<InputField name="ТекущийKid" id="32">
 					<DataPath>ТекущийKid</DataPath>
 					<Title>
@@ -304,6 +315,22 @@
 					<v8:Length>0</v8:Length>
 					<v8:AllowedLength>Variable</v8:AllowedLength>
 				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="ВремяЖизниТокена" id="63">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Время жизни access-токена, сек</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:decimal</v8:Type>
+				<v8:NumberQualifiers>
+					<v8:Digits>6</v8:Digits>
+					<v8:FractionDigits>0</v8:FractionDigits>
+					<v8:AllowedSign>Nonnegative</v8:AllowedSign>
+				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
 		<Attribute name="ТекущийKid" id="45">

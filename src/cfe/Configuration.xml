@@ -126,6 +126,7 @@
 			<Constant>oidc_URLСервисаПроверкиПароля</Constant>
 			<Constant>oidc_ИспользоватьOIDCПровайдер</Constant>
 			<Constant>oidc_ФорматSubject</Constant>
+			<Constant>oidc_ВремяЖизниAccessТокена</Constant>
 			<CommonForm>oidc_НастройкиПровайдера</CommonForm>
 			<Catalog>http_APIКлючи</Catalog>
 			<Catalog>http_HTTPСервисы</Catalog>
