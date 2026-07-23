@@ -38,7 +38,66 @@
 		<Event name="OnCreateAtServer">ПриСозданииНаСервере</Event>
 	</Events>
 	<ChildItems>
-		<UsualGroup name="ГруппаПочта" id="5">
+		<UsualGroup name="ГруппаКаталог" id="5">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Каталог</v8:content>
+				</v8:item>
+			</Title>
+			<Group>Vertical</Group>
+			<Representation>WeakSeparation</Representation>
+			<ExtendedTooltip name="ГруппаКаталогРасширеннаяПодсказка" id="6"/>
+			<ChildItems>
+				<CheckBoxField name="ВыгружатьВсё" id="7">
+					<DataPath>ВыгружатьВсё</DataPath>
+					<CheckBoxType>Auto</CheckBoxType>
+					<TitleLocation>Right</TitleLocation>
+					<ContextMenu name="ВыгружатьВсёКонтекстноеМеню" id="8"/>
+					<ExtendedTooltip name="ВыгружатьВсёРасширеннаяПодсказка" id="9">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Снятый флаг включает отбор: в кабинет попадёт только то, что перечислено в регистре «Публикуемая в кабинете номенклатура» — позициями или группами. Группа публикует всё вложенное на любую глубину. Пока флаг установлен, регистр не используется.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</CheckBoxField>
+				<LabelDecoration name="ПояснениеОтбор" id="10">
+					<Title formatted="false">
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Снимите флаг, чтобы отдавать не весь каталог, а только отмеченные позиции и группы.</v8:content>
+						</v8:item>
+					</Title>
+					<ContextMenu name="ПояснениеОтборКонтекстноеМеню" id="11"/>
+					<ExtendedTooltip name="ПояснениеОтборРасширеннаяПодсказка" id="12"/>
+				</LabelDecoration>
+				<InputField name="ВидЦены" id="13">
+					<DataPath>ВидЦены</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Вид цены</v8:content>
+						</v8:item>
+					</Title>
+					<ChoiceButton>true</ChoiceButton>
+					<ClearButton>true</ClearButton>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="ВидЦеныКонтекстноеМеню" id="14"/>
+					<ExtendedTooltip name="ВидЦеныРасширеннаяПодсказка" id="15">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>По этому виду цены отдаются цены в кабинет. Временное решение: цены по соглашениям с клиентами будут добавлены позже, тогда этот вид останется значением по умолчанию для тех, у кого соглашения нет.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
+				</InputField>
+			</ChildItems>
+		</UsualGroup>
+		<UsualGroup name="ГруппаПочта" id="16">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -47,9 +106,9 @@
 			</Title>
 			<Group>Vertical</Group>
 			<Representation>WeakSeparation</Representation>
-			<ExtendedTooltip name="ГруппаПочтаРасширеннаяПодсказка" id="6"/>
+			<ExtendedTooltip name="ГруппаПочтаРасширеннаяПодсказка" id="17"/>
 			<ChildItems>
-				<InputField name="УчетнаяЗапись" id="7">
+				<InputField name="УчетнаяЗапись" id="18">
 					<DataPath>УчетнаяЗапись</DataPath>
 					<Title>
 						<v8:item>
@@ -61,8 +120,8 @@
 					<ClearButton>true</ClearButton>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<HorizontalStretch>true</HorizontalStretch>
-					<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="8"/>
-					<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="9">
+					<ContextMenu name="УчетнаяЗаписьКонтекстноеМеню" id="19"/>
+					<ExtendedTooltip name="УчетнаяЗаписьРасширеннаяПодсказка" id="20">
 						<Title formatted="false">
 							<v8:item>
 								<v8:lang>ru</v8:lang>
@@ -71,15 +130,37 @@
 						</Title>
 					</ExtendedTooltip>
 				</InputField>
-				<LabelDecoration name="СостояниеПочты" id="10">
-					<ContextMenu name="СостояниеПочтыКонтекстноеМеню" id="11"/>
-					<ExtendedTooltip name="СостояниеПочтыРасширеннаяПодсказка" id="12"/>
+				<LabelDecoration name="СостояниеПочты" id="21">
+					<ContextMenu name="СостояниеПочтыКонтекстноеМеню" id="22"/>
+					<ExtendedTooltip name="СостояниеПочтыРасширеннаяПодсказка" id="23"/>
 				</LabelDecoration>
 			</ChildItems>
 		</UsualGroup>
 	</ChildItems>
 	<Attributes>
-		<Attribute name="УчетнаяЗапись" id="13">
+		<Attribute name="ВыгружатьВсё" id="24">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выгружать всё</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>xs:boolean</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="ВидЦены" id="25">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Вид цены</v8:content>
+				</v8:item>
+			</Title>
+			<Type>
+				<v8:Type>cfg:CatalogRef.ВидыЦен</v8:Type>
+			</Type>
+		</Attribute>
+		<Attribute name="УчетнаяЗапись" id="26">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -92,7 +173,7 @@
 		</Attribute>
 	</Attributes>
 	<Commands>
-		<Command name="Записать" id="14">
+		<Command name="Записать" id="27">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -101,7 +182,7 @@
 			</Title>
 			<Action>Записать</Action>
 		</Command>
-		<Command name="ПроверитьПочту" id="15">
+		<Command name="ПроверитьПочту" id="28">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
