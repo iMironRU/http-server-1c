@@ -7,28 +7,51 @@
 		</v8:item>
 	</Title>
 	<AutoTitle>false</AutoTitle>
-	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1"/>
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="КнопкаСгенерироватьСекрет" id="1">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.СгенерироватьСекрет</CommandName>
+				<Title>
+					<v8:item>
+						<v8:lang>ru</v8:lang>
+						<v8:content>Сгенерировать client_secret</v8:content>
+					</v8:item>
+				</Title>
+				<ExtendedTooltip name="КнопкаСгенерироватьСекретРасширеннаяПодсказка" id="2"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
 	<Events>
 		<Event name="OnOpen">ПриОткрытии</Event>
 	</Events>
 	<ChildItems>
-		<UsualGroup name="ГруппаОсновное" id="1">
+		<UsualGroup name="ГруппаОсновное" id="3">
 			<Group>Vertical</Group>
 			<ShowTitle>false</ShowTitle>
-			<ExtendedTooltip name="ГруппаОсновноеРасширеннаяПодсказка" id="2"/>
+			<ExtendedTooltip name="ГруппаОсновноеРасширеннаяПодсказка" id="4"/>
 			<ChildItems>
-				<InputField name="Наименование" id="3">
+				<InputField name="Наименование" id="5">
 					<DataPath>Объект.Наименование</DataPath>
-					<InputHint>
+					<Title>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Отображаемое имя приложения</v8:content>
+							<v8:content>Наименование</v8:content>
 						</v8:item>
-					</InputHint>
-					<ContextMenu name="НаименованиеКонтекстноеМеню" id="4"/>
-					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="5"/>
+					</Title>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="НаименованиеКонтекстноеМеню" id="6"/>
+					<ExtendedTooltip name="НаименованиеРасширеннаяПодсказка" id="7">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Человекочитаемое имя приложения. Показывается пользователю на форме входа при запросе доступа.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</InputField>
-				<InputField name="client_id" id="6">
+				<InputField name="client_id" id="8">
 					<DataPath>Объект.client_id</DataPath>
 					<Title>
 						<v8:item>
@@ -36,17 +59,25 @@
 							<v8:content>client_id</v8:content>
 						</v8:item>
 					</Title>
-					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
 					<InputHint>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Уникальный идентификатор клиента</v8:content>
+							<v8:content>my-app</v8:content>
 						</v8:item>
 					</InputHint>
-					<ContextMenu name="client_idКонтекстноеМеню" id="7"/>
-					<ExtendedTooltip name="client_idРасширеннаяПодсказка" id="8"/>
+					<ContextMenu name="client_idКонтекстноеМеню" id="9"/>
+					<ExtendedTooltip name="client_idРасширеннаяПодсказка" id="10">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Идентификатор приложения. Передаётся клиентом в /authorize и /token и попадает в claim aud выпускаемых токенов.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</InputField>
-				<InputField name="redirect_uri" id="9">
+				<InputField name="redirect_uri" id="11">
 					<DataPath>Объект.redirect_uri</DataPath>
 					<Title>
 						<v8:item>
@@ -54,36 +85,58 @@
 							<v8:content>redirect_uri</v8:content>
 						</v8:item>
 					</Title>
-					<AutoMarkIncomplete>true</AutoMarkIncomplete>
+					<TitleLocation>Top</TitleLocation>
+					<AutoMaxWidth>false</AutoMaxWidth>
 					<HorizontalStretch>true</HorizontalStretch>
 					<InputHint>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>https://app.example/callback — точное совпадение</v8:content>
+							<v8:content>https://my-app.example/callback</v8:content>
 						</v8:item>
 					</InputHint>
-					<ContextMenu name="redirect_uriКонтекстноеМеню" id="10"/>
-					<ExtendedTooltip name="redirect_uriРасширеннаяПодсказка" id="11"/>
+					<ContextMenu name="redirect_uriКонтекстноеМеню" id="12"/>
+					<ExtendedTooltip name="redirect_uriРасширеннаяПодсказка" id="13">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Адрес возврата после входа. Сверяется на точное совпадение: значение из запроса, отличающееся хотя бы одним символом, отклоняется. Так закрывается подстановка чужого адреса возврата (open redirect).</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</InputField>
-				<CheckBoxField name="Активен" id="12">
+				<CheckBoxField name="Активен" id="14">
 					<DataPath>Объект.Активен</DataPath>
 					<CheckBoxType>Auto</CheckBoxType>
 					<TitleLocation>Right</TitleLocation>
-					<ContextMenu name="АктивенКонтекстноеМеню" id="13"/>
-					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="14"/>
+					<ContextMenu name="АктивенКонтекстноеМеню" id="15"/>
+					<ExtendedTooltip name="АктивенРасширеннаяПодсказка" id="16">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Снятый флаг мгновенно закрывает приложению вход: /authorize и /token начинают отвечать ошибкой, ранее выданные refresh-токены перестают обновляться.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</CheckBoxField>
-				<InputField name="Описание" id="15">
+				<InputField name="Описание" id="17">
 					<DataPath>Объект.Описание</DataPath>
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Описание</v8:content>
+						</v8:item>
+					</Title>
+					<TitleLocation>Top</TitleLocation>
 					<MultiLine>true</MultiLine>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<Height>3</Height>
 					<HorizontalStretch>true</HorizontalStretch>
-					<ContextMenu name="ОписаниеКонтекстноеМеню" id="16"/>
-					<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="17"/>
+					<ContextMenu name="ОписаниеКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="ОписаниеРасширеннаяПодсказка" id="19"/>
 				</InputField>
 			</ChildItems>
 		</UsualGroup>
-		<UsualGroup name="ГруппаСекрет" id="18">
+		<UsualGroup name="ГруппаСекрет" id="20">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -92,20 +145,9 @@
 			</Title>
 			<Group>Vertical</Group>
 			<Representation>WeakSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаСекретРасширеннаяПодсказка" id="19"/>
+			<ExtendedTooltip name="ГруппаСекретРасширеннаяПодсказка" id="21"/>
 			<ChildItems>
-				<LabelDecoration name="ПодсказкаСекрет" id="20">
-					<Title formatted="false">
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>client_secret хранится только как SHA-256 хеш и показывается один раз при генерации. Потеряли — сгенерируйте заново.</v8:content>
-						</v8:item>
-					</Title>
-					<ContextMenu name="ПодсказкаСекретКонтекстноеМеню" id="21"/>
-					<ExtendedTooltip name="ПодсказкаСекретРасширеннаяПодсказка" id="22"/>
-				</LabelDecoration>
-				<InputField name="СтатусСекрета" id="23">
+				<InputField name="СтатусСекрета" id="22">
 					<DataPath>СтатусСекрета</DataPath>
 					<Title>
 						<v8:item>
@@ -114,20 +156,28 @@
 						</v8:item>
 					</Title>
 					<ReadOnly>true</ReadOnly>
-					<TitleLocation>Left</TitleLocation>
-					<ContextMenu name="СтатусСекретаКонтекстноеМеню" id="24"/>
-					<ExtendedTooltip name="СтатусСекретаРасширеннаяПодсказка" id="25"/>
+					<AutoMaxWidth>false</AutoMaxWidth>
+					<HorizontalStretch>true</HorizontalStretch>
+					<ContextMenu name="СтатусСекретаКонтекстноеМеню" id="23"/>
+					<ExtendedTooltip name="СтатусСекретаРасширеннаяПодсказка" id="24">
+						<Title formatted="false">
+							<v8:item>
+								<v8:lang>ru</v8:lang>
+								<v8:content>Сам секрет в базе не хранится — только его SHA-256 хеш, поэтому подсмотреть его позже невозможно. Значение показывается один раз, в момент генерации.</v8:content>
+							</v8:item>
+						</Title>
+					</ExtendedTooltip>
 				</InputField>
-				<Button name="КнопкаСгенерироватьСекрет" id="26">
-					<CommandName>Form.Command.СгенерироватьСекрет</CommandName>
-					<Title>
+				<LabelDecoration name="ПодсказкаСекрет" id="25">
+					<Title formatted="false">
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Сгенерировать client_secret</v8:content>
+							<v8:content>Хранится только хеш. Показывается один раз — потеряли, сгенерируйте заново.</v8:content>
 						</v8:item>
 					</Title>
-					<ExtendedTooltip name="КнопкаСгенерироватьСекретРасширеннаяПодсказка" id="27"/>
-				</Button>
+					<ContextMenu name="ПодсказкаСекретКонтекстноеМеню" id="26"/>
+					<ExtendedTooltip name="ПодсказкаСекретРасширеннаяПодсказка" id="27"/>
+				</LabelDecoration>
 			</ChildItems>
 		</UsualGroup>
 	</ChildItems>
@@ -160,7 +210,7 @@
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Сгенерировать client_secret</v8:content>
+					<v8:content>Сгенерировать секрет</v8:content>
 				</v8:item>
 			</Title>
 			<Action>СгенерироватьСекрет</Action>
