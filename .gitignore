@@ -32,3 +32,4 @@ Thumbs.db
 # Локальная разработка
 /.claude
 /1.zip
+src/cfe/ConfigDumpInfo.xml
