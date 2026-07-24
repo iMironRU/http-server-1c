@@ -105,7 +105,6 @@
 			<CommonModule>ПользователиПереопределяемый</CommonModule>
 			<CommonModule>oidc_ОбновлениеVRD</CommonModule>
 			<CommonModule>oidc_РегистрацияHTTPПодсистема</CommonModule>
-			<CommonModule>cm_ЛичныйКабинетHTTPПодсистема</CommonModule>
 			<HTTPService>http_JRPC</HTTPService>
 			<HTTPService>http_REST</HTTPService>
 			<HTTPService>http_Ping</HTTPService>
@@ -121,7 +120,6 @@
 			<FunctionalOption>oidc_ИспользоватьOIDCПровайдер</FunctionalOption>
 			<CommonCommand>oidc_НастройкиПровайдера</CommonCommand>
 			<CommonCommand>http_НастройкиСервера</CommonCommand>
-			<CommonCommand>cm_НастройкиКабинета</CommonCommand>
 			<Constant>http_URLGitHubРепозиторий</Constant>
 			<Constant>http_ИспользоватьРегламентныеЗадания</Constant>
 			<Constant>http_УровеньЛогирования</Constant>
@@ -131,14 +129,6 @@
 			<Constant>oidc_ИспользоватьOIDCПровайдер</Constant>
 			<Constant>oidc_ФорматSubject</Constant>
 			<Constant>oidc_ВремяЖизниAccessТокена</Constant>
-			<Constant>cm_УчетнаяЗаписьПочтыКабинета</Constant>
-			<Constant>cm_ВыгружатьВсюНоменклатуру</Constant>
-			<Constant>cm_ВидЦеныКабинета</Constant>
-			<Constant>cm_ОрганизацияЗаказов</Constant>
-			<Constant>cm_СкладЗаказов</Constant>
-			<Constant>cm_ПодразделениеЗаказов</Constant>
-			<Constant>cm_ГруппаДоступаКабинета</Constant>
-			<CommonForm>cm_НастройкиКабинета</CommonForm>
 			<CommonForm>oidc_НастройкиПровайдера</CommonForm>
 			<Catalog>http_APIКлючи</Catalog>
 			<Catalog>http_HTTPСервисы</Catalog>
@@ -147,7 +137,6 @@
 			<Enum>http_HTTPМетоды</Enum>
 			<Enum>http_ТипыВызововJRPC</Enum>
 			<Enum>http_АлгоритмыПодписи</Enum>
-			<Enum>cm_СтатусыЗаявокНаДоступ</Enum>
 			<DataProcessor>http_СамодиагностикаHTTPСервера</DataProcessor>
 			<DataProcessor>http_МастерПубликации</DataProcessor>
 			<InformationRegister>http_ЖурналВходящихЗапросов</InformationRegister>
@@ -162,8 +151,6 @@
 			<InformationRegister>oidc_ТокеныOIDC</InformationRegister>
 			<InformationRegister>oidc_ПубликацииVRD</InformationRegister>
 			<InformationRegister>oidc_РеквизитыКонтрагентов</InformationRegister>
-			<InformationRegister>cm_ПубликуемаяНоменклатура</InformationRegister>
-			<Document>cm_ЗаявкаНаДоступ</Document>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
