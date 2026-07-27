@@ -25,6 +25,8 @@
 			</Picture>
 			<Content>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.http_HTTPСервисы</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">Catalog.http_ДоверенныеOrigins</xr:Item>
+				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.http_CORSДоступ</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">Catalog.http_APIКлючи</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.http_ЖурналВходящихЗапросов</xr:Item>
 				<xr:Item xsi:type="xr:MDObjectRef">InformationRegister.http_МаршрутыHTTP</xr:Item>
