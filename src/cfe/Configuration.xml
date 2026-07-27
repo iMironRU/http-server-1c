@@ -137,6 +137,7 @@
 			<Enum>http_HTTPМетоды</Enum>
 			<Enum>http_ТипыВызововJRPC</Enum>
 			<Enum>http_АлгоритмыПодписи</Enum>
+			<Enum>http_УровниЛогирования</Enum>
 			<DataProcessor>http_СамодиагностикаHTTPСервера</DataProcessor>
 			<DataProcessor>http_МастерПубликации</DataProcessor>
 			<InformationRegister>http_ЖурналВходящихЗапросов</InformationRegister>

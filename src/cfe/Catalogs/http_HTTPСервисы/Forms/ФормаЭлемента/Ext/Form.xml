@@ -45,21 +45,11 @@
 			</Title>
 			<ExtendedTooltip name="ГруппаЖурналированиеРасширеннаяПодсказка" id="16"/>
 			<ChildItems>
-				<CheckBoxField name="Журналирование" id="17">
-					<DataPath>Объект.Журналирование</DataPath>
-					<ContextMenu name="ЖурналированиеКонтекстноеМеню" id="18"/>
-					<ExtendedTooltip name="ЖурналированиеРасширеннаяПодсказка" id="19"/>
-				</CheckBoxField>
-				<CheckBoxField name="РегистрироватьТелоЗапроса" id="20">
-					<DataPath>Объект.РегистрироватьТелоЗапроса</DataPath>
-					<ContextMenu name="РегистрироватьТелоЗапросаКонтекстноеМеню" id="21"/>
-					<ExtendedTooltip name="РегистрироватьТелоЗапросаРасширеннаяПодсказка" id="22"/>
-				</CheckBoxField>
-				<CheckBoxField name="РегистрироватьТелоОтвета" id="23">
-					<DataPath>Объект.РегистрироватьТелоОтвета</DataPath>
-					<ContextMenu name="РегистрироватьТелоОтветаКонтекстноеМеню" id="24"/>
-					<ExtendedTooltip name="РегистрироватьТелоОтветаРасширеннаяПодсказка" id="25"/>
-				</CheckBoxField>
+				<InputField name="УровеньЛогирования" id="17">
+					<DataPath>Объект.УровеньЛогирования</DataPath>
+					<ContextMenu name="УровеньЛогированияКонтекстноеМеню" id="18"/>
+					<ExtendedTooltip name="УровеньЛогированияРасширеннаяПодсказка" id="19"/>
+				</InputField>
 				<InputField name="МаксимальнаяДлинаТелаЗапроса" id="26">
 					<DataPath>Объект.МаксимальнаяДлинаТелаЗапроса</DataPath>
 					<Title>
