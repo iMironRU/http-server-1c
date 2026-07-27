@@ -18,406 +18,422 @@
 			<Title formatted="false">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>Мастер формирует default.vrd и строку include для Apache по составу HTTP-сервисов. Проверьте состав и секреты, задайте параметры публикации, затем сформируйте и сохраните файлы.</v8:content>
+					<v8:content>Формирует default.vrd и include-строку Apache по составу HTTP-сервисов.</v8:content>
 				</v8:item>
 			</Title>
 			<ContextMenu name="ПояснениеКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="ПояснениеРасширеннаяПодсказка" id="3"/>
 		</LabelDecoration>
-		<UsualGroup name="ГруппаСервисы" id="4">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сервисы и секреты</v8:content>
-				</v8:item>
-			</Title>
-			<Group>Vertical</Group>
-			<Representation>WeakSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаСервисыРасширеннаяПодсказка" id="5"/>
+		<Pages name="СтраницыМастера" id="4">
+			<PagesRepresentation>TabsOnTop</PagesRepresentation>
+			<ExtendedTooltip name="СтраницыМастераРасширеннаяПодсказка" id="5"/>
 			<ChildItems>
-				<CommandBar name="ПанельСервисов" id="6">
-					<ExtendedTooltip name="ПанельСервисовРасширеннаяПодсказка" id="7"/>
+				<Page name="СтраницаНастройка" id="6">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Настройка</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="СтраницаНастройкаРасширеннаяПодсказка" id="7"/>
 					<ChildItems>
-						<Button name="КнОбновитьСервисы" id="8">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.ОбновитьСервисы</CommandName>
+						<UsualGroup name="ГруппаСервисы" id="8">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Обновить</v8:content>
+									<v8:content>Сервисы и секреты</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="КнОбновитьСервисыРасширеннаяПодсказка" id="9"/>
-						</Button>
-						<Button name="КнСоздатьСекрет" id="10">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.СоздатьСекрет</CommandName>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаСервисыРасширеннаяПодсказка" id="9"/>
+							<ChildItems>
+								<CommandBar name="ПанельСервисов" id="10">
+									<ExtendedTooltip name="ПанельСервисовРасширеннаяПодсказка" id="11"/>
+									<ChildItems>
+										<Button name="КнОбновитьСервисы" id="12">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.ОбновитьСервисы</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Обновить</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КнОбновитьСервисыРасширеннаяПодсказка" id="13"/>
+										</Button>
+										<Button name="КнСоздатьСекрет" id="14">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.СоздатьСекрет</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Создать секрет</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КнСоздатьСекретРасширеннаяПодсказка" id="15"/>
+										</Button>
+										<Button name="КнСоздатьAnon" id="16">
+											<Type>CommandBarButton</Type>
+											<CommandName>Form.Command.СоздатьAnon</CommandName>
+											<Title>
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>Создать анонимного пользователя</v8:content>
+												</v8:item>
+											</Title>
+											<ExtendedTooltip name="КнСоздатьAnonРасширеннаяПодсказка" id="17"/>
+										</Button>
+									</ChildItems>
+								</CommandBar>
+								<Table name="СписокСервисов" id="18">
+									<DataPath>Сервисы</DataPath>
+									<CommandBarLocation>None</CommandBarLocation>
+									<Height>10</Height>
+									<ContextMenu name="СписокСервисовКонтекстноеМеню" id="19"/>
+									<AutoCommandBar name="СписокСервисовКоманднаяПанель" id="20"/>
+									<ExtendedTooltip name="СписокСервисовРасширеннаяПодсказка" id="21"/>
+									<SearchStringAddition name="СписокСервисовСтрокаПоиска" id="22">
+										<AdditionSource>
+											<Item>СписокСервисов</Item>
+											<Type>SearchStringRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокСервисовСтрокаПоискаКонтекстноеМеню" id="23"/>
+										<ExtendedTooltip name="СписокСервисовСтрокаПоискаРасширеннаяПодсказка" id="24"/>
+									</SearchStringAddition>
+									<ViewStatusAddition name="СписокСервисовСостояниеПросмотра" id="25">
+										<AdditionSource>
+											<Item>СписокСервисов</Item>
+											<Type>ViewStatusRepresentation</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокСервисовСостояниеПросмотраКонтекстноеМеню" id="26"/>
+										<ExtendedTooltip name="СписокСервисовСостояниеПросмотраРасширеннаяПодсказка" id="27"/>
+									</ViewStatusAddition>
+									<SearchControlAddition name="СписокСервисовУправлениеПоиском" id="28">
+										<AdditionSource>
+											<Item>СписокСервисов</Item>
+											<Type>SearchControl</Type>
+										</AdditionSource>
+										<ContextMenu name="СписокСервисовУправлениеПоискомКонтекстноеМеню" id="29"/>
+										<ExtendedTooltip name="СписокСервисовУправлениеПоискомРасширеннаяПодсказка" id="30"/>
+									</SearchControlAddition>
+									<ChildItems>
+										<InputField name="ИмяСервиса" id="31">
+											<DataPath>Сервисы.ИмяСервиса</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="ИмяСервисаКонтекстноеМеню" id="32"/>
+											<ExtendedTooltip name="ИмяСервисаРасширеннаяПодсказка" id="33"/>
+										</InputField>
+										<InputField name="Синоним" id="34">
+											<DataPath>Сервисы.Синоним</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="СинонимКонтекстноеМеню" id="35"/>
+											<ExtendedTooltip name="СинонимРасширеннаяПодсказка" id="36"/>
+										</InputField>
+										<InputField name="RootURL" id="37">
+											<DataPath>Сервисы.RootURL</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="RootURLКонтекстноеМеню" id="38"/>
+											<ExtendedTooltip name="RootURLРасширеннаяПодсказка" id="39"/>
+										</InputField>
+										<CheckBoxField name="Публиковать" id="40">
+											<DataPath>Сервисы.Публиковать</DataPath>
+											<CheckBoxType>Auto</CheckBoxType>
+											<TitleLocation>Right</TitleLocation>
+											<ContextMenu name="ПубликоватьКонтекстноеМеню" id="41"/>
+											<ExtendedTooltip name="ПубликоватьРасширеннаяПодсказка" id="42"/>
+										</CheckBoxField>
+										<InputField name="РежимАутентификации" id="43">
+											<DataPath>Сервисы.РежимАутентификации</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="РежимАутентификацииКонтекстноеМеню" id="44"/>
+											<ExtendedTooltip name="РежимАутентификацииРасширеннаяПодсказка" id="45"/>
+										</InputField>
+										<InputField name="Audience" id="46">
+											<DataPath>Сервисы.Audience</DataPath>
+											<ContextMenu name="AudienceКонтекстноеМеню" id="47"/>
+											<ExtendedTooltip name="AudienceРасширеннаяПодсказка" id="48"/>
+											<Events>
+												<Event name="OnChange">СписокСервисовAudienceПриИзменении</Event>
+											</Events>
+										</InputField>
+										<InputField name="АктивныхСекретов" id="49">
+											<DataPath>Сервисы.АктивныхСекретов</DataPath>
+											<ReadOnly>true</ReadOnly>
+											<ContextMenu name="АктивныхСекретовКонтекстноеМеню" id="50"/>
+											<ExtendedTooltip name="АктивныхСекретовРасширеннаяПодсказка" id="51"/>
+										</InputField>
+									</ChildItems>
+								</Table>
+							</ChildItems>
+						</UsualGroup>
+						<UsualGroup name="ГруппаПараметры" id="52">
 							<Title>
 								<v8:item>
 									<v8:lang>ru</v8:lang>
-									<v8:content>Создать секрет</v8:content>
+									<v8:content>Параметры публикации</v8:content>
 								</v8:item>
 							</Title>
-							<ExtendedTooltip name="КнСоздатьСекретРасширеннаяПодсказка" id="11"/>
-						</Button>
-						<Button name="КнСоздатьAnon" id="12">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.СоздатьAnon</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Создать анонимного пользователя</v8:content>
-								</v8:item>
-							</Title>
-							<ExtendedTooltip name="КнСоздатьAnonРасширеннаяПодсказка" id="13"/>
-						</Button>
+							<Group>Vertical</Group>
+							<Representation>WeakSeparation</Representation>
+							<ShowTitle>true</ShowTitle>
+							<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="53"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаПараметрыКолонки" id="54">
+									<Group>AlwaysHorizontal</Group>
+									<ExtendedTooltip name="ГруппаПараметрыКолонкиРасширеннаяПодсказка" id="55"/>
+									<ChildItems>
+										<UsualGroup name="ГруппаПарамЛево" id="56">
+											<Group>Vertical</Group>
+											<United>false</United>
+											<ExtendedTooltip name="ГруппаПарамЛевоРасширеннаяПодсказка" id="57"/>
+											<ChildItems>
+												<InputField name="BasePath" id="58">
+													<DataPath>BasePath</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>URL-путь публикации (base в vrd)</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="BasePathКонтекстноеМеню" id="59"/>
+													<ExtendedTooltip name="BasePathРасширеннаяПодсказка" id="60"/>
+												</InputField>
+												<InputField name="Srvr" id="61">
+													<DataPath>Srvr</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Сервер 1С (Srvr)</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="SrvrКонтекстноеМеню" id="62"/>
+													<ExtendedTooltip name="SrvrРасширеннаяПодсказка" id="63"/>
+												</InputField>
+												<InputField name="Ref" id="64">
+													<DataPath>Ref</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Имя базы на сервере (Ref)</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="RefКонтекстноеМеню" id="65"/>
+													<ExtendedTooltip name="RefРасширеннаяПодсказка" id="66"/>
+												</InputField>
+												<InputField name="IBPathFile" id="67">
+													<DataPath>IBPathFile</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ИЛИ путь к файловой базе (File=…)</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="IBPathFileКонтекстноеМеню" id="68"/>
+													<ExtendedTooltip name="IBPathFileРасширеннаяПодсказка" id="69"/>
+												</InputField>
+											</ChildItems>
+										</UsualGroup>
+										<UsualGroup name="ГруппаПарамПраво" id="70">
+											<Group>Vertical</Group>
+											<United>false</United>
+											<ExtendedTooltip name="ГруппаПарамПравоРасширеннаяПодсказка" id="71"/>
+											<ChildItems>
+												<InputField name="PathVRDНаСервереApache" id="72">
+													<DataPath>PathVRDНаСервереApache</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>Путь к vrd на стороне Apache</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="PathVRDНаСервереApacheКонтекстноеМеню" id="73"/>
+													<ExtendedTooltip name="PathVRDНаСервереApacheРасширеннаяПодсказка" id="74"/>
+												</InputField>
+												<InputField name="Эмитент" id="75">
+													<DataPath>Эмитент</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>JWT issuer (обычно ssl)</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="ЭмитентКонтекстноеМеню" id="76"/>
+													<ExtendedTooltip name="ЭмитентРасширеннаяПодсказка" id="77"/>
+												</InputField>
+												<InputField name="АнонимныйПольз" id="78">
+													<DataPath>АнонимныйПольз</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>ИБ-пользователь для анонимных сервисов</v8:content>
+														</v8:item>
+													</Title>
+													<ContextMenu name="АнонимныйПользКонтекстноеМеню" id="79"/>
+													<ExtendedTooltip name="АнонимныйПользРасширеннаяПодсказка" id="80"/>
+												</InputField>
+												<CheckBoxField name="ИспользоватьDebug" id="81">
+													<DataPath>ИспользоватьDebug</DataPath>
+													<Title>
+														<v8:item>
+															<v8:lang>ru</v8:lang>
+															<v8:content>&lt;debug&gt; в vrd</v8:content>
+														</v8:item>
+													</Title>
+													<CheckBoxType>Auto</CheckBoxType>
+													<TitleLocation>Right</TitleLocation>
+													<ContextMenu name="ИспользоватьDebugКонтекстноеМеню" id="82"/>
+													<ExtendedTooltip name="ИспользоватьDebugРасширеннаяПодсказка" id="83"/>
+												</CheckBoxField>
+											</ChildItems>
+										</UsualGroup>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
-				</CommandBar>
-				<Table name="СписокСервисов" id="14">
-					<DataPath>Сервисы</DataPath>
-					<CommandBarLocation>None</CommandBarLocation>
-					<Height>8</Height>
-					<ContextMenu name="СписокСервисовКонтекстноеМеню" id="15"/>
-					<AutoCommandBar name="СписокСервисовКоманднаяПанель" id="16"/>
-					<ExtendedTooltip name="СписокСервисовРасширеннаяПодсказка" id="17"/>
-					<SearchStringAddition name="СписокСервисовСтрокаПоиска" id="18">
-						<AdditionSource>
-							<Item>СписокСервисов</Item>
-							<Type>SearchStringRepresentation</Type>
-						</AdditionSource>
-						<ContextMenu name="СписокСервисовСтрокаПоискаКонтекстноеМеню" id="19"/>
-						<ExtendedTooltip name="СписокСервисовСтрокаПоискаРасширеннаяПодсказка" id="20"/>
-					</SearchStringAddition>
-					<ViewStatusAddition name="СписокСервисовСостояниеПросмотра" id="21">
-						<AdditionSource>
-							<Item>СписокСервисов</Item>
-							<Type>ViewStatusRepresentation</Type>
-						</AdditionSource>
-						<ContextMenu name="СписокСервисовСостояниеПросмотраКонтекстноеМеню" id="22"/>
-						<ExtendedTooltip name="СписокСервисовСостояниеПросмотраРасширеннаяПодсказка" id="23"/>
-					</ViewStatusAddition>
-					<SearchControlAddition name="СписокСервисовУправлениеПоиском" id="24">
-						<AdditionSource>
-							<Item>СписокСервисов</Item>
-							<Type>SearchControl</Type>
-						</AdditionSource>
-						<ContextMenu name="СписокСервисовУправлениеПоискомКонтекстноеМеню" id="25"/>
-						<ExtendedTooltip name="СписокСервисовУправлениеПоискомРасширеннаяПодсказка" id="26"/>
-					</SearchControlAddition>
+				</Page>
+				<Page name="СтраницаФайлы" id="84">
+					<Title>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Файлы</v8:content>
+						</v8:item>
+					</Title>
+					<Group>Vertical</Group>
+					<ExtendedTooltip name="СтраницаФайлыРасширеннаяПодсказка" id="85"/>
 					<ChildItems>
-						<InputField name="ИмяСервиса" id="27">
-							<DataPath>Сервисы.ИмяСервиса</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<ContextMenu name="ИмяСервисаКонтекстноеМеню" id="28"/>
-							<ExtendedTooltip name="ИмяСервисаРасширеннаяПодсказка" id="29"/>
-						</InputField>
-						<InputField name="Синоним" id="30">
-							<DataPath>Сервисы.Синоним</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<ContextMenu name="СинонимКонтекстноеМеню" id="31"/>
-							<ExtendedTooltip name="СинонимРасширеннаяПодсказка" id="32"/>
-						</InputField>
-						<InputField name="RootURL" id="33">
-							<DataPath>Сервисы.RootURL</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<ContextMenu name="RootURLКонтекстноеМеню" id="34"/>
-							<ExtendedTooltip name="RootURLРасширеннаяПодсказка" id="35"/>
-						</InputField>
-						<CheckBoxField name="Публиковать" id="36">
-							<DataPath>Сервисы.Публиковать</DataPath>
-							<CheckBoxType>Auto</CheckBoxType>
-							<TitleLocation>Right</TitleLocation>
-							<ContextMenu name="ПубликоватьКонтекстноеМеню" id="37"/>
-							<ExtendedTooltip name="ПубликоватьРасширеннаяПодсказка" id="38"/>
-						</CheckBoxField>
-						<InputField name="РежимАутентификации" id="39">
-							<DataPath>Сервисы.РежимАутентификации</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<ContextMenu name="РежимАутентификацииКонтекстноеМеню" id="40"/>
-							<ExtendedTooltip name="РежимАутентификацииРасширеннаяПодсказка" id="41"/>
-						</InputField>
-						<InputField name="Audience" id="42">
-							<DataPath>Сервисы.Audience</DataPath>
-							<ContextMenu name="AudienceКонтекстноеМеню" id="43"/>
-							<ExtendedTooltip name="AudienceРасширеннаяПодсказка" id="44"/>
-							<Events>
-								<Event name="OnChange">СписокСервисовAudienceПриИзменении</Event>
-							</Events>
-						</InputField>
-						<InputField name="АктивныхСекретов" id="45">
-							<DataPath>Сервисы.АктивныхСекретов</DataPath>
-							<ReadOnly>true</ReadOnly>
-							<ContextMenu name="АктивныхСекретовКонтекстноеМеню" id="46"/>
-							<ExtendedTooltip name="АктивныхСекретовРасширеннаяПодсказка" id="47"/>
-						</InputField>
+						<CommandBar name="ПанельРезультаты" id="86">
+							<ExtendedTooltip name="ПанельРезультатыРасширеннаяПодсказка" id="87"/>
+							<ChildItems>
+								<Button name="КнСформироватьVRD" id="88">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.СформироватьVRD</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сформировать VRD</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнСформироватьVRDРасширеннаяПодсказка" id="89"/>
+								</Button>
+								<Button name="КнСформироватьApache" id="90">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.СформироватьApache</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сформировать Apache</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнСформироватьApacheРасширеннаяПодсказка" id="91"/>
+								</Button>
+								<Button name="КнСохранитьVRD" id="92">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.СохранитьVRDВФайл</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сохранить VRD…</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнСохранитьVRDРасширеннаяПодсказка" id="93"/>
+								</Button>
+								<Button name="КнСохранитьApache" id="94">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.СохранитьApacheВФайл</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Сохранить Apache…</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнСохранитьApacheРасширеннаяПодсказка" id="95"/>
+								</Button>
+								<Button name="КнВыбратьПуть" id="96">
+									<Type>CommandBarButton</Type>
+									<CommandName>Form.Command.ВыбратьПутьVRD</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Выбрать путь…</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнВыбратьПутьРасширеннаяПодсказка" id="97"/>
+								</Button>
+							</ChildItems>
+						</CommandBar>
+						<UsualGroup name="ГруппаТекстов" id="98">
+							<Group>AlwaysHorizontal</Group>
+							<ExtendedTooltip name="ГруппаТекстовРасширеннаяПодсказка" id="99"/>
+							<ChildItems>
+								<UsualGroup name="ГруппаVRD" id="100">
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="ГруппаVRDРасширеннаяПодсказка" id="101"/>
+									<ChildItems>
+										<LabelDecoration name="ЛейблVRD" id="102">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>default.vrd:</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ЛейблVRDКонтекстноеМеню" id="103"/>
+											<ExtendedTooltip name="ЛейблVRDРасширеннаяПодсказка" id="104"/>
+										</LabelDecoration>
+										<InputField name="ТекстVRD" id="105">
+											<DataPath>ТекстVRD</DataPath>
+											<MultiLine>true</MultiLine>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>18</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ContextMenu name="ТекстVRDКонтекстноеМеню" id="106"/>
+											<ExtendedTooltip name="ТекстVRDРасширеннаяПодсказка" id="107"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+								<UsualGroup name="ГруппаApache" id="108">
+									<Group>Vertical</Group>
+									<ExtendedTooltip name="ГруппаApacheРасширеннаяПодсказка" id="109"/>
+									<ChildItems>
+										<LabelDecoration name="ЛейблApache" id="110">
+											<Title formatted="false">
+												<v8:item>
+													<v8:lang>ru</v8:lang>
+													<v8:content>http-server-1c.conf (include):</v8:content>
+												</v8:item>
+											</Title>
+											<ContextMenu name="ЛейблApacheКонтекстноеМеню" id="111"/>
+											<ExtendedTooltip name="ЛейблApacheРасширеннаяПодсказка" id="112"/>
+										</LabelDecoration>
+										<InputField name="ТекстApacheConf" id="113">
+											<DataPath>ТекстApacheConf</DataPath>
+											<MultiLine>true</MultiLine>
+											<AutoMaxWidth>false</AutoMaxWidth>
+											<Height>18</Height>
+											<HorizontalStretch>true</HorizontalStretch>
+											<ContextMenu name="ТекстApacheConfКонтекстноеМеню" id="114"/>
+											<ExtendedTooltip name="ТекстApacheConfРасширеннаяПодсказка" id="115"/>
+										</InputField>
+									</ChildItems>
+								</UsualGroup>
+							</ChildItems>
+						</UsualGroup>
 					</ChildItems>
-				</Table>
+				</Page>
 			</ChildItems>
-		</UsualGroup>
-		<UsualGroup name="ГруппаПараметры" id="48">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Параметры публикации</v8:content>
-				</v8:item>
-			</Title>
-			<Group>Vertical</Group>
-			<Representation>WeakSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаПараметрыРасширеннаяПодсказка" id="49"/>
-			<ChildItems>
-				<UsualGroup name="ГруппаПараметрыКолонки" id="50">
-					<Group>AlwaysHorizontal</Group>
-					<ExtendedTooltip name="ГруппаПараметрыКолонкиРасширеннаяПодсказка" id="51"/>
-					<ChildItems>
-						<UsualGroup name="ГруппаПарамЛево" id="52">
-							<Group>Vertical</Group>
-							<United>false</United>
-							<ExtendedTooltip name="ГруппаПарамЛевоРасширеннаяПодсказка" id="53"/>
-							<ChildItems>
-								<InputField name="BasePath" id="54">
-									<DataPath>BasePath</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>URL-путь публикации (base в vrd)</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="BasePathКонтекстноеМеню" id="55"/>
-									<ExtendedTooltip name="BasePathРасширеннаяПодсказка" id="56"/>
-								</InputField>
-								<InputField name="Srvr" id="57">
-									<DataPath>Srvr</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Сервер 1С (Srvr)</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="SrvrКонтекстноеМеню" id="58"/>
-									<ExtendedTooltip name="SrvrРасширеннаяПодсказка" id="59"/>
-								</InputField>
-								<InputField name="Ref" id="60">
-									<DataPath>Ref</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Имя базы на сервере (Ref)</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="RefКонтекстноеМеню" id="61"/>
-									<ExtendedTooltip name="RefРасширеннаяПодсказка" id="62"/>
-								</InputField>
-								<InputField name="IBPathFile" id="63">
-									<DataPath>IBPathFile</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>ИЛИ путь к файловой базе (File=…)</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="IBPathFileКонтекстноеМеню" id="64"/>
-									<ExtendedTooltip name="IBPathFileРасширеннаяПодсказка" id="65"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="ГруппаПарамПраво" id="66">
-							<Group>Vertical</Group>
-							<United>false</United>
-							<ExtendedTooltip name="ГруппаПарамПравоРасширеннаяПодсказка" id="67"/>
-							<ChildItems>
-								<InputField name="PathVRDНаСервереApache" id="68">
-									<DataPath>PathVRDНаСервереApache</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>Путь к vrd на стороне Apache</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="PathVRDНаСервереApacheКонтекстноеМеню" id="69"/>
-									<ExtendedTooltip name="PathVRDНаСервереApacheРасширеннаяПодсказка" id="70"/>
-								</InputField>
-								<InputField name="Эмитент" id="71">
-									<DataPath>Эмитент</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>JWT issuer (обычно ssl)</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="ЭмитентКонтекстноеМеню" id="72"/>
-									<ExtendedTooltip name="ЭмитентРасширеннаяПодсказка" id="73"/>
-								</InputField>
-								<InputField name="АнонимныйПольз" id="74">
-									<DataPath>АнонимныйПольз</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>ИБ-пользователь для анонимных сервисов</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="АнонимныйПользКонтекстноеМеню" id="75"/>
-									<ExtendedTooltip name="АнонимныйПользРасширеннаяПодсказка" id="76"/>
-								</InputField>
-								<CheckBoxField name="ИспользоватьDebug" id="77">
-									<DataPath>ИспользоватьDebug</DataPath>
-									<Title>
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>&lt;debug&gt; в vrd</v8:content>
-										</v8:item>
-									</Title>
-									<CheckBoxType>Auto</CheckBoxType>
-									<TitleLocation>Right</TitleLocation>
-									<ContextMenu name="ИспользоватьDebugКонтекстноеМеню" id="78"/>
-									<ExtendedTooltip name="ИспользоватьDebugРасширеннаяПодсказка" id="79"/>
-								</CheckBoxField>
-							</ChildItems>
-						</UsualGroup>
-					</ChildItems>
-				</UsualGroup>
-			</ChildItems>
-		</UsualGroup>
-		<UsualGroup name="ГруппаРезультаты" id="80">
-			<Title>
-				<v8:item>
-					<v8:lang>ru</v8:lang>
-					<v8:content>Сгенерированные файлы</v8:content>
-				</v8:item>
-			</Title>
-			<Group>Vertical</Group>
-			<Representation>WeakSeparation</Representation>
-			<ShowTitle>true</ShowTitle>
-			<ExtendedTooltip name="ГруппаРезультатыРасширеннаяПодсказка" id="81"/>
-			<ChildItems>
-				<CommandBar name="ПанельРезультаты" id="82">
-					<ExtendedTooltip name="ПанельРезультатыРасширеннаяПодсказка" id="83"/>
-					<ChildItems>
-						<Button name="КнСформироватьVRD" id="84">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.СформироватьVRD</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Сформировать VRD</v8:content>
-								</v8:item>
-							</Title>
-							<ExtendedTooltip name="КнСформироватьVRDРасширеннаяПодсказка" id="85"/>
-						</Button>
-						<Button name="КнСформироватьApache" id="86">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.СформироватьApache</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Сформировать Apache</v8:content>
-								</v8:item>
-							</Title>
-							<ExtendedTooltip name="КнСформироватьApacheРасширеннаяПодсказка" id="87"/>
-						</Button>
-						<Button name="КнСохранитьVRD" id="88">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.СохранитьVRDВФайл</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Сохранить VRD…</v8:content>
-								</v8:item>
-							</Title>
-							<ExtendedTooltip name="КнСохранитьVRDРасширеннаяПодсказка" id="89"/>
-						</Button>
-						<Button name="КнСохранитьApache" id="90">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.СохранитьApacheВФайл</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Сохранить Apache…</v8:content>
-								</v8:item>
-							</Title>
-							<ExtendedTooltip name="КнСохранитьApacheРасширеннаяПодсказка" id="91"/>
-						</Button>
-						<Button name="КнВыбратьПуть" id="92">
-							<Type>CommandBarButton</Type>
-							<CommandName>Form.Command.ВыбратьПутьVRD</CommandName>
-							<Title>
-								<v8:item>
-									<v8:lang>ru</v8:lang>
-									<v8:content>Выбрать путь…</v8:content>
-								</v8:item>
-							</Title>
-							<ExtendedTooltip name="КнВыбратьПутьРасширеннаяПодсказка" id="93"/>
-						</Button>
-					</ChildItems>
-				</CommandBar>
-				<UsualGroup name="ГруппаТекстов" id="94">
-					<Group>AlwaysHorizontal</Group>
-					<ExtendedTooltip name="ГруппаТекстовРасширеннаяПодсказка" id="95"/>
-					<ChildItems>
-						<UsualGroup name="ГруппаVRD" id="96">
-							<Group>Vertical</Group>
-							<ExtendedTooltip name="ГруппаVRDРасширеннаяПодсказка" id="97"/>
-							<ChildItems>
-								<LabelDecoration name="ЛейблVRD" id="98">
-									<Title formatted="false">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>default.vrd:</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="ЛейблVRDКонтекстноеМеню" id="99"/>
-									<ExtendedTooltip name="ЛейблVRDРасширеннаяПодсказка" id="100"/>
-								</LabelDecoration>
-								<InputField name="ТекстVRD" id="101">
-									<DataPath>ТекстVRD</DataPath>
-									<MultiLine>true</MultiLine>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<Height>12</Height>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ContextMenu name="ТекстVRDКонтекстноеМеню" id="102"/>
-									<ExtendedTooltip name="ТекстVRDРасширеннаяПодсказка" id="103"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-						<UsualGroup name="ГруппаApache" id="104">
-							<Group>Vertical</Group>
-							<ExtendedTooltip name="ГруппаApacheРасширеннаяПодсказка" id="105"/>
-							<ChildItems>
-								<LabelDecoration name="ЛейблApache" id="106">
-									<Title formatted="false">
-										<v8:item>
-											<v8:lang>ru</v8:lang>
-											<v8:content>http-server-1c.conf (include):</v8:content>
-										</v8:item>
-									</Title>
-									<ContextMenu name="ЛейблApacheКонтекстноеМеню" id="107"/>
-									<ExtendedTooltip name="ЛейблApacheРасширеннаяПодсказка" id="108"/>
-								</LabelDecoration>
-								<InputField name="ТекстApacheConf" id="109">
-									<DataPath>ТекстApacheConf</DataPath>
-									<MultiLine>true</MultiLine>
-									<AutoMaxWidth>false</AutoMaxWidth>
-									<Height>12</Height>
-									<HorizontalStretch>true</HorizontalStretch>
-									<ContextMenu name="ТекстApacheConfКонтекстноеМеню" id="110"/>
-									<ExtendedTooltip name="ТекстApacheConfРасширеннаяПодсказка" id="111"/>
-								</InputField>
-							</ChildItems>
-						</UsualGroup>
-					</ChildItems>
-				</UsualGroup>
-			</ChildItems>
-		</UsualGroup>
+		</Pages>
 	</ChildItems>
 	<Attributes>
-		<Attribute name="Объект" id="112">
+		<Attribute name="Объект" id="116">
 			<Type>
 				<v8:Type>cfg:DataProcessorObject.http_МастерПубликации</v8:Type>
 			</Type>
 			<MainAttribute>true</MainAttribute>
 		</Attribute>
-		<Attribute name="Сервисы" id="113">
+		<Attribute name="Сервисы" id="117">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -428,7 +444,7 @@
 				<v8:Type>v8:ValueTable</v8:Type>
 			</Type>
 			<Columns>
-				<Column name="ИмяСервиса" id="114">
+				<Column name="ИмяСервиса" id="118">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
@@ -437,7 +453,7 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="Синоним" id="115">
+				<Column name="Синоним" id="119">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
@@ -446,12 +462,12 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="Публиковать" id="116">
+				<Column name="Публиковать" id="120">
 					<Type>
 						<v8:Type>xs:boolean</v8:Type>
 					</Type>
 				</Column>
-				<Column name="РежимАутентификации" id="117">
+				<Column name="РежимАутентификации" id="121">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
@@ -460,7 +476,7 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="Audience" id="118">
+				<Column name="Audience" id="122">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
@@ -469,7 +485,7 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="АктивныхСекретов" id="119">
+				<Column name="АктивныхСекретов" id="123">
 					<Type>
 						<v8:Type>xs:decimal</v8:Type>
 						<v8:NumberQualifiers>
@@ -479,7 +495,7 @@
 						</v8:NumberQualifiers>
 					</Type>
 				</Column>
-				<Column name="RootURL" id="120">
+				<Column name="RootURL" id="124">
 					<Type>
 						<v8:Type>xs:string</v8:Type>
 						<v8:StringQualifiers>
@@ -488,14 +504,14 @@
 						</v8:StringQualifiers>
 					</Type>
 				</Column>
-				<Column name="СсылкаНаСервис" id="121">
+				<Column name="СсылкаНаСервис" id="125">
 					<Type>
 						<v8:Type>cfg:CatalogRef.http_HTTPСервисы</v8:Type>
 					</Type>
 				</Column>
 			</Columns>
 		</Attribute>
-		<Attribute name="BasePath" id="122">
+		<Attribute name="BasePath" id="126">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -510,7 +526,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="Srvr" id="123">
+		<Attribute name="Srvr" id="127">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -525,7 +541,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="Ref" id="124">
+		<Attribute name="Ref" id="128">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -540,7 +556,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="IBPathFile" id="125">
+		<Attribute name="IBPathFile" id="129">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -555,7 +571,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="Эмитент" id="126">
+		<Attribute name="Эмитент" id="130">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -570,7 +586,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="АнонимныйПольз" id="127">
+		<Attribute name="АнонимныйПольз" id="131">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -585,7 +601,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="ИспользоватьDebug" id="128">
+		<Attribute name="ИспользоватьDebug" id="132">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -596,7 +612,7 @@
 				<v8:Type>xs:boolean</v8:Type>
 			</Type>
 		</Attribute>
-		<Attribute name="PathVRDНаСервереApache" id="129">
+		<Attribute name="PathVRDНаСервереApache" id="133">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -611,7 +627,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="СрокЖизниСекунд" id="130">
+		<Attribute name="СрокЖизниСекунд" id="134">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -627,7 +643,7 @@
 				</v8:NumberQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="ТекстVRD" id="131">
+		<Attribute name="ТекстVRD" id="135">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -642,7 +658,7 @@
 				</v8:StringQualifiers>
 			</Type>
 		</Attribute>
-		<Attribute name="ТекстApacheConf" id="132">
+		<Attribute name="ТекстApacheConf" id="136">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -659,7 +675,7 @@
 		</Attribute>
 	</Attributes>
 	<Commands>
-		<Command name="ОбновитьСервисы" id="133">
+		<Command name="ОбновитьСервисы" id="137">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -668,7 +684,7 @@
 			</Title>
 			<Action>ОбновитьСервисы</Action>
 		</Command>
-		<Command name="СоздатьAnon" id="134">
+		<Command name="СоздатьAnon" id="138">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -677,7 +693,7 @@
 			</Title>
 			<Action>СоздатьAnon</Action>
 		</Command>
-		<Command name="СоздатьСекрет" id="135">
+		<Command name="СоздатьСекрет" id="139">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -686,7 +702,7 @@
 			</Title>
 			<Action>СоздатьСекрет</Action>
 		</Command>
-		<Command name="СформироватьVRD" id="136">
+		<Command name="СформироватьVRD" id="140">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -695,7 +711,7 @@
 			</Title>
 			<Action>СформироватьVRD</Action>
 		</Command>
-		<Command name="СформироватьApache" id="137">
+		<Command name="СформироватьApache" id="141">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -704,7 +720,7 @@
 			</Title>
 			<Action>СформироватьApache</Action>
 		</Command>
-		<Command name="СохранитьVRDВФайл" id="138">
+		<Command name="СохранитьVRDВФайл" id="142">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -713,7 +729,7 @@
 			</Title>
 			<Action>СохранитьVRDВФайл</Action>
 		</Command>
-		<Command name="СохранитьApacheВФайл" id="139">
+		<Command name="СохранитьApacheВФайл" id="143">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
@@ -722,7 +738,7 @@
 			</Title>
 			<Action>СохранитьApacheВФайл</Action>
 		</Command>
-		<Command name="ВыбратьПутьVRD" id="140">
+		<Command name="ВыбратьПутьVRD" id="144">
 			<Title>
 				<v8:item>
 					<v8:lang>ru</v8:lang>
