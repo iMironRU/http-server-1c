@@ -105,6 +105,7 @@
 			<CommonModule>ПользователиПереопределяемый</CommonModule>
 			<CommonModule>oidc_ОбновлениеVRD</CommonModule>
 			<CommonModule>oidc_РегистрацияHTTPПодсистема</CommonModule>
+			<CommonModule>http_CORSСлужебный</CommonModule>
 			<HTTPService>http_JRPC</HTTPService>
 			<HTTPService>http_REST</HTTPService>
 			<HTTPService>http_Ping</HTTPService>
@@ -134,6 +135,7 @@
 			<Catalog>http_HTTPСервисы</Catalog>
 			<Catalog>oidc_КлиентыOIDC</Catalog>
 			<Catalog>oidc_КлючиПодписи</Catalog>
+			<Catalog>http_ДоверенныеOrigins</Catalog>
 			<Enum>http_HTTPМетоды</Enum>
 			<Enum>http_ТипыВызововJRPC</Enum>
 			<Enum>http_АлгоритмыПодписи</Enum>
@@ -152,6 +154,7 @@
 			<InformationRegister>oidc_ТокеныOIDC</InformationRegister>
 			<InformationRegister>oidc_ПубликацииVRD</InformationRegister>
 			<InformationRegister>oidc_РеквизитыКонтрагентов</InformationRegister>
+			<InformationRegister>http_CORSДоступ</InformationRegister>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
