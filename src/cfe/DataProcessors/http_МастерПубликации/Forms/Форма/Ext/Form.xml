@@ -498,6 +498,16 @@
 									</Title>
 									<ExtendedTooltip name="КнПрименитьСиблингиРасширеннаяПодсказка" id="134" />
 								</Button>
+								<Button name="КнЗапуститьАдмином" id="153">
+									<CommandName>Form.Command.ЗапуститьОтИмениАдминистратора</CommandName>
+									<Title>
+										<v8:item>
+											<v8:lang>ru</v8:lang>
+											<v8:content>Запустить 1С от администратора</v8:content>
+										</v8:item>
+									</Title>
+									<ExtendedTooltip name="КнЗапуститьАдминомРасширеннаяПодсказка" id="154" />
+								</Button>
 							</ChildItems>
 						</UsualGroup>
 						<HTMLDocumentField name="ПросмотрСиблинги" id="150">
@@ -896,6 +906,9 @@
 		</Command>
 		<Command name="ПрименитьСиблинги" id="147">
 			<Action>ПрименитьСиблинги</Action>
+		</Command>
+		<Command name="ЗапуститьОтИмениАдминистратора" id="148">
+			<Action>ЗапуститьОтИмениАдминистратора</Action>
 		</Command>
 	</Commands>
 </Form>
