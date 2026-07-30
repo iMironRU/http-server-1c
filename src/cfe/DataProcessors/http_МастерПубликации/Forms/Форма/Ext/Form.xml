@@ -500,6 +500,15 @@
 								</Button>
 							</ChildItems>
 						</UsualGroup>
+						<HTMLDocumentField name="ПросмотрСиблинги" id="150">
+							<DataPath>СиблингиHTML</DataPath>
+							<TitleLocation>None</TitleLocation>
+							<HorizontalStretch>true</HorizontalStretch>
+							<VerticalStretch>true</VerticalStretch>
+							<Height>18</Height>
+							<ContextMenu name="ПросмотрСиблингиКонтекстноеМеню" id="151" />
+							<ExtendedTooltip name="ПросмотрСиблингиРасширеннаяПодсказка" id="152" />
+						</HTMLDocumentField>
 						<InputField name="ПолеТекстСиблинги" id="135">
 							<DataPath>ТекстСиблинги</DataPath>
 							<Title>
@@ -510,7 +519,7 @@
 							</Title>
 							<ReadOnly>true</ReadOnly>
 							<MultiLine>true</MultiLine>
-							<Height>16</Height>
+							<Height>2</Height>
 							<AutoMaxWidth>false</AutoMaxWidth>
 							<HorizontalStretch>true</HorizontalStretch>
 							<VerticalStretch>true</VerticalStretch>
@@ -779,6 +788,15 @@
 			</Type>
 		</Attribute>
 		<Attribute name="КаталогПубликацииБазы" id="138">
+			<Type>
+				<v8:Type>xs:string</v8:Type>
+				<v8:StringQualifiers>
+					<v8:Length>0</v8:Length>
+					<v8:AllowedLength>Variable</v8:AllowedLength>
+				</v8:StringQualifiers>
+			</Type>
+		</Attribute>
+		<Attribute name="СиблингиHTML" id="140">
 			<Type>
 				<v8:Type>xs:string</v8:Type>
 				<v8:StringQualifiers>
